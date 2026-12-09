@@ -1,0 +1,667 @@
+query,intent,category,baseline_output,baseline_rouge1,baseline_rougeL,baseline_bleu,naive_rag_output,naive_rag_rouge1,naive_rag_rougeL,naive_rag_bleu,hybrid_rag_output,hybrid_rag_rouge1,hybrid_rag_rougeL,hybrid_rag_bleu,hybrid_predicted_intent
+need help to shop several of ur item,place_order,ORDER,"I'm sorry, but I am an AI language model and do not have the ability to sell or purchase items. Can you please provide more information on what kind of assistance you need?",0.07971014492753624,0.057971014492753624,1.636980938909026e-05,"I'm sorry, but I don't see any specific product names mentioned in your message. Could you please provide more details so I can assist you better?",0.037037037037037035,0.022222222222222223,2.26923066951167e-06,"I'm sorry, but I don't see any specific product names mentioned in your message. Could you please provide more details so I can assist you better?",0.037037037037037035,0.022222222222222223,2.26923066951167e-06,order_multiple_items
+i need assistance trying to update the shipping address,change_shipping_address,SHIPPING,"Sure, I'm here to help! Can you please provide me with your order number and the current shipping address that you would like to update?",0.11538461538461538,0.06153846153846155,5.229934943096175e-06,"To update the shipping address, you should:
+
+1. Contact the carrier directly through their online system (e.g., FedEx, UPS) to report the change.
+2. Follow any specific instructions provided by the carrier regarding how to update the address.
+3. Ensure that all necessary information is included in your communication, such as the new address details, date of shipment, and reason for the change.
+4. Keep track of when the updated address was received and confirm that the change was made successfully.
+
+If you encounter issues during the process, consider reaching out to the carrier's support team for further assistance.",0.2865671641791045,0.13134328358208955,0.0018053701651701652,"To update the shipping address, you should:
+
+1. Contact the carrier directly through their online system (e.g., FedEx, UPS) to report the change.
+2. Follow any specific instructions provided by the carrier regarding how to update the address.
+3. Ensure that all necessary information is included in your communication, such as the new address details, date of shipment, and reason for the change.
+4. Keep track of when the updated address was received and confirm that the change was made successfully.
+
+If you encounter issues during the process, consider reaching out to the carrier's support team for further assistance.",0.2865671641791045,0.13134328358208955,0.0018053701651701652,update_shipping_address
+I do not know how to check the cancellation  penalties,check_cancellation_fee,CANCEL,"To check if there are any cancellation penalties, you can follow these steps:
+
+1. Review your contract: Check your rental agreement or lease document for any clauses related to cancellations.
+
+2. Contact your landlord: Reach out to your landlord and ask about their policy on cancellation fees. They should be able to provide information on what happens when tenants cancel before the end of their lease term.
+
+3. Look at local laws: Some areas have specific regulations regarding renter's rights in terms of cancellation fees. You may want to consult with a legal expert or look up relevant state or federal laws.
+
+4.",0.2095808383233533,0.10778443113772455,0.0020639632236978812,"To check the cancellation penalties, you can review your account settings within the platform or app that offers the subscription service. Look for options related to cancellation policies, such as ""cancelation fees"" or ""restoration costs."" These details will outline what happens if you choose to cancel before the end of the subscription term. If you're unsure about these specifics, contacting customer support through the provided channels should provide more information.",0.17940199335548174,0.09966777408637872,0.0013619193421520943,"To check the cancellation penalties, you can review your account settings within the platform or app that offers the subscription service. Look for options related to cancellation policies, such as ""cancelation fees"" or ""restoration costs."" These details will outline what happens if you choose to cancel before the end of the subscription term. If you're unsure about these specifics, contacting customer support through the provided channels should provide more information.",0.17940199335548174,0.09966777408637872,0.0013619193421520943,check_policy
+want assistance to see the payment modalities,check_payment_methods,PAYMENT,"I'm sorry, but as an AI language model, I don't have access to your personal information or account details. Can you please provide me with more specific information about what you're looking for?",0.06206896551724138,0.04137931034482759,1.0589700371163638e-05,"To view the payment modalities, please refer to the following steps:
+
+### Step 1: Verify Identity
+Before proceeding, ensure you have verified your identity. This step helps prevent unauthorized access to sensitive information.
+
+### Step 2: Identify Issue Type
+Determine whether the issue involves an **Authorization Hold**, a **Decline**, or a **Charge Problem**. These types of issues will require different handling approaches.
+
+### Step 3: Handle Authorization Holds
+If there is an **Authorization Hold**, proceed to the next step. An Authorization Hold indicates that the transaction has been approved but the amount",0.2274052478134111,0.1457725947521866,0.0033824030957002914,"To view the payment modalities, please refer to the following steps:
+
+### Step 1: Verify Identity
+Before proceeding, ensure you have verified your identity. This step helps prevent unauthorized access to sensitive information.
+
+### Step 2: Identify Issue Type
+Determine whether the issue involves an **Authorization Hold**, a **Decline**, or a **Charge Problem**. These types of issues will require different handling approaches.
+
+### Step 3: Handle Authorization Holds
+If there is an **Authorization Hold**, proceed to the next step. An Authorization Hold indicates that the transaction has been approved but the amount",0.2274052478134111,0.1457725947521866,0.0033824030957002914,help_with_payment_options
+how can I get information about opening a standard account?,create_account,ACCOUNT,"To open a standard account, you will need to follow these steps:
+
+1. Choose the type of account you want (e.g., savings, checking, etc.)
+2. Fill out an application form with your personal and financial information
+3. Submit the application for approval
+4. Wait for approval and receive your account statement
+
+If you have any questions or concerns along the way, don't hesitate to reach out to customer service for assistance.",0.20625000000000002,0.09375,0.0004389711756358678,"To obtain information about opening a standard account, you should follow these steps:
+
+1. **Verify Identity**: Ensure your identity is confirmed by verifying your credentials against our system. This step helps prevent unauthorized access to sensitive information.
+
+2. **Identify the Right**: Determine which rights you need to exercise regarding the account opening process. Common rights include accessing account information, viewing application status, and understanding the terms and conditions associated with the account.
+
+3. **Log the Request**: Record the request in our system. This will help track the progress of the request and ensure accountability.
+
+4. **Route the Request",0.2898550724637681,0.1391304347826087,0.005209687376984895,"To obtain information about opening a standard account, you should follow these steps:
+
+1. **Verify Identity**: Ensure your identity is confirmed by verifying your credentials against our system. This step helps prevent unauthorized access to sensitive information.
+
+2. **Identify the Right**: Determine which rights you need to exercise regarding the account opening process. Common rights include accessing account information, viewing application status, and understanding the terms and conditions associated with the account.
+
+3. **Log the Request**: Record the request in our system. This will help track the progress of the request and ensure accountability.
+
+4. **Route the Request",0.2898550724637681,0.1391304347826087,0.005209687376984895,account_creation
+I do not know how to see the status of order {{Order Number}},track_order,ORDER,"To check the status of your order, you can follow these steps:
+
+1. Go to the website or app where you placed the order.
+2. Look for an ""Orders"" section or tab. This is usually located at the top of the page and contains information about all orders made by you.
+3. Click on the specific order number that corresponds to the one you're interested in.
+4. On the order details page, look for a ""Status"" or ""Delivery Status"" section. This will show you when the order was shipped, if it's still being processed, or if it has",0.311377245508982,0.1497005988023952,0.004565843401565279,"To see the status of your order, you should provide the following information:
+
+1. Your order's identifier (usually a unique code).
+2. Your registered email address.
+3. A tracking number provided by the carrier.
+
+Once you have these details, you can access the tracking system through the carrier's website or app. This will give you real-time updates on the progress of your order. Please note that it may take up to 24 hours for the tracking information to be available after a label is generated.",0.3043478260869565,0.14906832298136646,0.016471210703158188,"To see the status of your order, you should provide the following information:
+
+1. Your order's identifier (usually a unique code).
+2. Your registered email address.
+3. A tracking number provided by the carrier.
+
+Once you have these details, you can access the tracking system through the carrier's website or app. This will give you real-time updates on the progress of your order. Please note that it may take up to 24 hours for the tracking information to be available after a label is generated.",0.3043478260869565,0.14906832298136646,0.016471210703158188,track_order_status
+need help editing m address,change_shipping_address,SHIPPING,"I'm sorry, but I am not sure what you mean by ""editing M address"". Could you please provide more information or context?",0.02877697841726619,0.02158273381294964,2.508294750922601e-07,"I'm sorry, I don't see any specific information about your request. Could you please provide more details?",0.0,0.0,0.0,"I'm sorry, I don't see any specific information about your request. Could you please provide more details?",0.0,0.0,0.0,edit_address
+how do I see at what time I can call customer support?,contact_customer_service,CONTACT,"To check the availability of customer support, you should:
+
+1. Visit your account's settings or preferences page.
+2. Look for an option labeled ""Support"" or ""Contact Us.""
+3. Find a section that lists different types of support (e.g., phone, email, chat).
+4. Check if there is a field where you can enter your preferred contact method and time.
+
+If this information isn't available in your account settings, you may need to reach out directly to customer support through their official channels to inquire about their availability.",0.21671826625386997,0.09287925696594428,0.0008642616573455701,"To determine when you can reach out for assistance via live chat or phone, check the ""Support Availability"" section provided in your support options. This information typically includes operating hours for each channel (live chat, phone, email/ticket) as well as any special considerations like after-hours handling or holiday adjustments. Always ensure that the time zone of the customer matches yours so that all communication is clear and effective.",0.21710526315789472,0.1644736842105263,0.0012259388805431878,"To determine when you can reach out for assistance via live chat or phone, check the ""Support Availability"" section provided in your support options. This information typically includes operating hours for each channel (live chat, phone, email/ticket) as well as any special considerations like after-hours handling or holiday adjustments. Always ensure that the time zone of the customer matches yours so that all communication is clear and effective.",0.21710526315789472,0.1644736842105263,0.0012259388805431878,ask_about_support_time
+using standard accouny,switch_account,ACCOUNT,"I'm sorry, but I don't understand what you're asking. Can you please provide more information or context?",0.014981273408239702,0.014981273408239702,1.2063808560721848e-08,"### Data Privacy
+
+#### Scope
+This document covers customer inquiries regarding their personal data: what information is stored, who has access to it, and how it is handled.
+
+#### Core Principles
+- Collect only necessary data; use it exclusively for its intended purpose.
+- Do not share customer data without explicit consent.
+- Ensure all communications between agents and customers are secure.
+
+#### Data Subject Requests
+- **Access:** The customer can request a copy of their personal data. This will be fulfilled within the statutory period upon identity verification.
+- **Correction:** If inaccuracies are found, they will be corrected via",0.3372781065088757,0.2899408284023669,0.04231168283535355,"### Data Privacy
+
+#### Scope
+This document covers customer inquiries regarding their personal data: what information is stored, who has access to it, and how it is handled.
+
+#### Core Principles
+- Collect only necessary data; use it exclusively for its intended purpose.
+- Do not share customer data without explicit consent.
+- Ensure all communications between agents and customers are secure.
+
+#### Data Subject Requests
+- **Access:** The customer can request a copy of their personal data. This will be fulfilled within the statutory period upon identity verification.
+- **Correction:** If inaccuracies are found, they will be corrected via",0.3372781065088757,0.2899408284023669,0.04231168283535355,account_setup
+I cannot afford order {{Order Number}},cancel_order,ORDER,I'm sorry to hear that you're unable to afford the order with Order Number {{Order Number}}. Is there anything else I can help you with?,0.0711743772241993,0.042704626334519574,2.2140622880438535e-06,"It seems you're experiencing issues with your payment method. Please check your available options and try again. If the problem persists, please reach out to our support team for assistance.",0.09122807017543859,0.07017543859649124,5.405289215653645e-06,"To address your concern about the charge of ${{Charge Amount}} related to Order #{{Order Number}}, please follow these steps:
+
+1. Confirm the charge details: Date, amount, and description.
+2. Check if this charge relates to an existing order, subscription, tax, or shipping component.
+3. Ensure there isn't a prorated charge due to a change in the billing cycle.
+4. Review any tax or shipping fees charged separately from the total amount.
+5. Investigate whether this was a genuine duplicate charge or a system error.
+6. Contact our support team to discuss the",0.3560830860534125,0.21364985163204744,0.004563735931273476,cancel_order
+speaking with assistant,contact_human_agent,CONTACT,Hello! How can I assist you today?,0.008968609865470852,0.008968609865470852,0.0,I'm here to help! How can I assist you today?,0.01762114537444934,0.00881057268722467,3.946353373477641e-12,I'm here to help! How can I assist you today?,0.01762114537444934,0.00881057268722467,3.946353373477641e-12,chat_with_assistant
+wanna see what shipment methods i can choose how do i do it,delivery_options,DELIVERY,"To check the available shipping options for your order, you typically need to follow these steps:
+
+1. **Log in** to your account on the website or app where you placed the order.
+2. **Navigate to the Order History or Checkout Page**: Look for an option that allows you to view past orders or navigate directly to the checkout page if you haven't done so already.
+3. **Select Your Order**: Locate and click on the specific order you want to view details about.
+4. **View Shipping Options**: On the order detail page, look for a section labeled ""Shipping"" or """,0.2882882882882883,0.15015015015015012,0.004800746370945693,"To select your preferred shipment method, you'll need to navigate through several options depending on your needs. Here's a general guide:
+
+### 1. Choose Your Shipping Method
+Most online stores will let you pick from different shipping options when placing an order. This could include free shipping, standard shipping, expedited shipping, or even international shipping if applicable.
+
+#### Steps:
+1. Go to the checkout page of the product you want to purchase.
+2. Look at the bottom of the page where there should be a section labeled ""Shipping"" or ""Delivery.""
+3. Click on the option that best",0.18126888217522658,0.09063444108761329,0.0015595423907838657,"To select your preferred shipment method, you'll need to navigate through several options depending on your needs. Here's a general guide:
+
+### 1. Choose Your Shipping Method
+Most online stores will let you pick from different shipping options when placing an order. This could include free shipping, standard shipping, expedited shipping, or even international shipping if applicable.
+
+#### Steps:
+1. Go to the checkout page of the product you want to purchase.
+2. Look at the bottom of the page where there should be a section labeled ""Shipping"" or ""Delivery.""
+3. Click on the option that best",0.18126888217522658,0.09063444108761329,0.0015595423907838657,order_shipping_method
+I can't check if there is anything wrong with my rebate,track_refund,REFUND,It seems like you're having trouble checking your rebate. Can you please provide more information on what kind of rebate you're trying to check?,0.029629629629629634,0.022222222222222227,7.656069449389609e-07,"To determine if there's something wrong with your rebate, you should:
+
+1. Review the terms of your rebate program carefully.
+2. Check any conditions or exclusions mentioned in the agreement.
+3. Compare the rebate amount claimed against what was promised.
+4. Contact customer support for clarification if needed.
+
+If discrepancies are found, follow up with them to resolve the issue.",0.1180327868852459,0.07868852459016393,0.00025626400458155234,"To determine if there's something wrong with your rebate, you should:
+
+1. Review the terms of your rebate program carefully.
+2. Check any conditions or exclusions mentioned in the agreement.
+3. Compare the rebate amount claimed against what was promised.
+4. Contact customer support for clarification if needed.
+
+If discrepancies are found, follow up with them to resolve the issue.",0.1180327868852459,0.07868852459016393,0.00025626400458155234,check_rebate_status
+I have an issue submitting the secondray delivery address,set_up_shipping_address,SHIPPING,I'm sorry to hear that you're experiencing issues with submitting your secondary delivery address. Can you please provide more information on what kind of issue you're facing? Are you receiving any error messages or prompts when trying to submit your address?,0.10071942446043165,0.06474820143884892,5.057916272961613e-05,"To resolve the issue of submitting the secondary delivery address, you should:
+
+1. Verify the accuracy of the address provided during the initial submission.
+2. Contact the carrier directly via phone or online support to inform them about the change.
+3. Follow any specific instructions they provide regarding how to proceed with the new address.
+4. Keep track of all communications related to the address change throughout the process.
+
+If the issue persists despite these steps, consider escalating the problem to higher levels within your company's support system.",0.22291021671826627,0.13003095975232198,0.001386572793655431,"To resolve the issue of submitting the secondary delivery address, you should:
+
+1. Verify the accuracy of the address provided during the initial submission.
+2. Contact the carrier directly via phone or online support to inform them about the change.
+3. Follow any specific instructions they provide regarding how to proceed with the new address.
+4. Keep track of all communications related to the address change throughout the process.
+
+If the issue persists despite these steps, consider escalating the problem to higher levels within your company's support system.",0.22291021671826627,0.13003095975232198,0.001386572793655431,address_entry_error
+can i place an order from {{Delivery City}},delivery_options,DELIVERY,"Yes, you can place an order from any delivery city in the world. Please provide me with your preferred delivery city and I will assist you further.",0.07662835249042146,0.06896551724137931,6.697499963030575e-06,"To place an order from {{Delivery City}}, please visit our website and navigate to the ""Order"" section. From there, select your preferred method of payment, choose your desired products, and proceed through the checkout process. Once you've completed your purchase, we'll send you an email confirmation with your order details, including the tracking information for your package. Please note that the tracking information may take up to 24 hours to become available once the label is printed.",0.20447284345047925,0.14057507987220447,0.010774323695509526,"To place an order from {{Delivery City}}, please visit our website and navigate to the ""Order"" section. From there, select your preferred method of payment, choose your desired products, and proceed through the checkout process. Once you've completed your purchase, we'll send you an email confirmation with your order details, including the tracking information for your package. Please note that the tracking information may take up to 24 hours to become available once the label is printed.",0.20447284345047925,0.14057507987220447,0.010774323695509526,place_order
+have a problem with creating my platinum account,create_account,ACCOUNT,I'm sorry to hear that you're having trouble creating your Platinum Account. Can you please provide more information about the issue?,0.06015037593984963,0.03759398496240601,2.6718144930461306e-07,"To troubleshoot your issue with creating a Platinum account, please follow these steps:
+
+1. **Capture Symptoms**: Describe exactly what you are experiencing when trying to create an account in the Platinum tier. Include if it's happening consistently across different devices or networks.
+
+2. **Environment Details**: Note down the application or browser version, operating system, and device type you're using.
+
+3. **Standard Recovery Sequence**:
+    - Update to the latest version of the app.
+    - Restart the app.
+    - Clear the app's cache.
+    - Retry on another network or device.
+
+4. **",0.3202416918429003,0.2416918429003021,0.023771055320797055,"To troubleshoot your issue with creating a Platinum account, please follow these steps:
+
+1. **Capture Symptoms**: Describe exactly what you are experiencing when trying to create an account in the Platinum tier. Include if it's happening consistently across different devices or networks.
+
+2. **Environment Details**: Note down the application or browser version, operating system, and device type you're using.
+
+3. **Standard Recovery Sequence**:
+    - Update to the latest version of the app.
+    - Restart the app.
+    - Clear the app's cache.
+    - Retry on another network or device.
+
+4. **",0.3202416918429003,0.2416918429003021,0.023771055320797055,create_account
+I do not know what I need to do to send some damn feedback,review,FEEDBACK,"It sounds like you're having trouble sending feedback, which can be frustrating! Can you please provide more information about the specific issue you're facing? Are you unsure of how to write your feedback or where to submit it?",0.09059233449477352,0.04181184668989547,5.103291728123501e-05,"To send feedback regarding your experience, you can follow these steps:
+
+1. **Verify Identity**: Ensure you have the correct information to proceed. This might involve verifying your email or phone number if you're accessing from outside the system.
+
+2. **Identify Your Right**: Determine which aspect of your rights you want to exercise (e.g., access, correction, deletion).
+
+3. **Log the Request**: Record the details of your request, including the reason for the request and the date.
+
+4. **Route the Request**: Send the request to the appropriate department responsible for handling your feedback. For example",0.26900584795321636,0.12280701754385966,0.003294867972089782,"To send feedback regarding your experience, you can follow these steps:
+
+1. **Verify Identity**: Ensure you have the correct information to proceed. This might involve verifying your email or phone number if you're accessing from outside the system.
+
+2. **Identify Your Right**: Determine which aspect of your rights you want to exercise (e.g., access, correction, deletion).
+
+3. **Log the Request**: Record the details of your request, including the reason for the request and the date.
+
+4. **Route the Request**: Send the request to the appropriate department responsible for handling your feedback. For example",0.26900584795321636,0.12280701754385966,0.003294867972089782,feedback_request
+I have to check if there are any updates on the restitution,track_refund,REFUND,"To check for updates on restitution, you can follow these steps:
+
+1. **Check Your Account**: Log into your account and look at the latest update section or notifications.
+
+2. **Contact Support**: Reach out to the support team of the company that offers restitution services. They should be able to provide information about any recent changes or updates.
+
+3. **Review Website/Platform Updates**: Check the website or platform where you're seeking restitution. Many companies now offer direct access to their policies and procedures through their official websites.
+
+4. **Follow Social Media Channels**: Follow the social media accounts of the company",0.2274052478134111,0.1107871720116618,0.002247756570626665,"To check for updates on restitution, you should visit the official website of the company or their social media pages where they usually post announcements about refunds, replacements, or other forms of compensation. You can also sign up for newsletters or follow them on platforms like Twitter or Facebook to stay updated with any new information regarding your case. If you're unsure how to proceed, reaching out directly to their support team through email or phone might be helpful as well.",0.14153846153846153,0.07999999999999999,0.000600924632711919,"To check for updates on restitution, you should visit the official website of the company or their social media pages where they usually post announcements about refunds, replacements, or other forms of compensation. You can also sign up for newsletters or follow them on platforms like Twitter or Facebook to stay updated with any new information regarding your case. If you're unsure how to proceed, reaching out directly to their support team through email or phone might be helpful as well.",0.14153846153846153,0.07999999999999999,0.000600924632711919,check_updates
+help me to acquire some of your article,place_order,ORDER,"I'm sorry, but as an AI language model, I don't have any articles that you can access or download. However, I'd be happy to help answer any questions or provide information on various topics related to the articles you may want to read. Please let me know how I can assist you further.",0.10561056105610561,0.052805280528052806,0.00027687504249134843,"Certainly! Here’s a summary of the key points from our SOP:
+
+### Data Privacy
+
+#### Scope
+This document covers requests related to personal data handling, including access, corrections, deletions, and marketing preferences. It also addresses concerns about data usage.
+
+#### Core Principles
+- Collect only necessary information.
+- Use collected data solely for its intended purpose.
+- Do not share customer data without authorization.
+
+#### Data Subject Requests
+- **Access:** Customers can request copies of their personal data. This is fulfilled within the statutory period upon identity verification.
+- **Correction:** Inaccuracies in the data are",0.3413173652694611,0.2754491017964072,0.02842678567158819,"Certainly! Here’s a summary of the key points from our SOP:
+
+### Data Privacy
+
+#### Scope
+This document covers requests related to personal data handling, including access, corrections, deletions, and marketing preferences. It also addresses concerns about data usage.
+
+#### Core Principles
+- Collect only necessary information.
+- Use collected data solely for its intended purpose.
+- Do not share customer data without authorization.
+
+#### Data Subject Requests
+- **Access:** Customers can request copies of their personal data. This is fulfilled within the statutory period upon identity verification.
+- **Correction:** Inaccuracies in the data are",0.3413173652694611,0.2754491017964072,0.02842678567158819,purchase_product
+track order {{Order Number}},track_order,ORDER,"I'm sorry, but I am unable to access information about specific orders. Can you please provide me with the Order Number and any other relevant details?",0.07662835249042146,0.05363984674329502,4.245546130791728e-06,"To track your order, please provide the following information:
+
+- Order Identifier: {{Order Number}}
+- Registered Email: [email@example.com]
+- Tracking Number: [Insert Tracking Number Here]
+
+You can find the latest updates at [Carrier's Website] (link). Please note that tracking may take up to 24 hours to show the first scan after a label is created. 
+
+If you are unable to locate your order within these guidelines, please contact us directly via phone or email.",0.2727272727272727,0.19480519480519476,0.02077834745373823,"To track your order, please provide the following information:
+
+- Order Identifier: {{Order Number}}
+- Registered Email: [email@example.com]
+- Tracking Number: [Insert Tracking Number Here]
+
+You can find the latest updates at [Carrier's Website] (link). Please note that tracking may take up to 24 hours to show the first scan after a label is created. 
+
+If you are unable to locate your order within these guidelines, please contact us directly via phone or email.",0.2727272727272727,0.19480519480519476,0.02077834745373823,track_order
+repor sign-up problems,registration_problems,ACCOUNT,"I'm sorry to hear that you're experiencing issues with your sign-up process. Can you please provide more information about the problem? What platform or website are you trying to sign up on, and what steps have you taken so far?",0.08053691275167785,0.053691275167785234,3.338797584367922e-05,"### Sign-Up Problems
+
+#### Issue: Email Address Already In Use
+**Description**: The user attempts to sign up using an existing email address that is already associated with another account.
+
+**Resolution Steps**:
+1. Verify if the email address is indeed taken by checking the database.
+2. Prompt the user to try signing up with a different email.
+3. Provide guidance on how to proceed if they encounter issues during signup.
+
+#### Issue: Account Locked Due to High Login Attempts
+**Description**: The user encounters a lockout message after multiple failed login attempts.
+
+**Resolution Steps**:
+1. Check",0.2420749279538905,0.12680115273775217,0.001603930567350365,"### Sign-Up Problems
+
+#### Issue: Email Address Already In Use
+**Description**: The user attempts to sign up using an existing email address that is already associated with another account.
+
+**Resolution Steps**:
+1. Verify if the email address is indeed taken by checking the database.
+2. Prompt the user to try signing up with a different email.
+3. Provide guidance on how to proceed if they encounter issues during signup.
+
+#### Issue: Account Locked Due to High Login Attempts
+**Description**: The user encounters a lockout message after multiple failed login attempts.
+
+**Resolution Steps**:
+1. Check",0.2420749279538905,0.12680115273775217,0.001603930567350365,account_creation_problems
+is it possible to see the bills from {{Person Name}}?,check_invoice,INVOICE,"I'm sorry, but I don't have access to personal information or bill details of any specific person. My knowledge is based on general information and doesn't include individual data. If you're trying to check someone's bills, you would need their permission to view them. Is there anything else I can help with?",0.11683848797250859,0.061855670103092786,0.00028491134128584154,"Yes, you can view the bills from {{Person Name}}. Please provide your name and any additional details such as the invoice number or date of purchase if available.",0.06870229007633587,0.04580152671755725,4.70580023646987e-06,"Yes, you can view the bills from {{Person Name}}. Please provide your name and any additional details such as the invoice number or date of purchase if available.",0.06870229007633587,0.04580152671755725,4.70580023646987e-06,view_bills
+assistance opening user account,registration_problems,ACCOUNT,"Hello! Welcome to our assistance system. How can I assist you with your account opening? Please provide any necessary information, such as your preferred bank or financial institution, and we'll help you set up an account.",0.06164383561643836,0.0410958904109589,1.8198363736714977e-05,"To assist you in opening your new account, please follow these steps:
+
+### Step 1: Verify Email Address
+Please enter the email address associated with your account. This will be the primary contact point for all communications related to your account.
+
+### Step 2: Set Up Security Questions
+We recommend setting up security questions that only you would know. These questions should include information about yourself that no one else could easily find out.
+
+### Step 3: Create Your Account
+After verifying your email and setting up security questions, proceed to create your account by entering your desired username and password. Ensure both",0.18591549295774648,0.10704225352112676,0.0007899918107080066,"To assist you in opening your new account, please follow these steps:
+
+### Step 1: Verify Email Address
+Please enter the email address associated with your account. This will be the primary contact point for all communications related to your account.
+
+### Step 2: Set Up Security Questions
+We recommend setting up security questions that only you would know. These questions should include information about yourself that no one else could easily find out.
+
+### Step 3: Create Your Account
+After verifying your email and setting up security questions, proceed to create your account by entering your desired username and password. Ensure both",0.18591549295774648,0.10704225352112676,0.0007899918107080066,account_creation
+I have to create a premium account for my fiance,create_account,ACCOUNT,"Creating a premium account can be an exciting step in your relationship, but it's important to ensure that you and your fiancé understand the terms and conditions of the service or product being purchased. Here are some general steps you might consider:
+
+1. **Research**: Look into what options are available for creating a premium account. This could include different types of accounts (e.g., subscription-based services, loyalty programs), payment methods, and any additional fees.
+
+2. **Check Terms and Conditions**: Review the terms and conditions of the account creation process. Understand what is included in the premium benefits, how much",0.21264367816091956,0.09770114942528735,0.0019013493118129434,"To proceed with creating a premium account for your fiancé(e), please follow these steps:
+
+### Step 1: Verify Identity
+Ensure you are authorized to create accounts on behalf of your fiancé(e). This typically involves verifying both your identity and the relationship between you two.
+
+### Step 2: Select Account Type
+Choose the appropriate account type (e.g., personal, business) based on your needs.
+
+### Step 3: Complete Registration Process
+Follow the registration process by providing necessary information such as name, email, phone number, and other required fields.
+
+### Step 4: Review Terms",0.17210682492581603,0.10089020771513353,0.001213715469136938,"To proceed with creating a premium account for your fiancé(e), please follow these steps:
+
+### Step 1: Verify Identity
+Ensure you are authorized to create accounts on behalf of your fiancé(e). This typically involves verifying both your identity and the relationship between you two.
+
+### Step 2: Select Account Type
+Choose the appropriate account type (e.g., personal, business) based on your needs.
+
+### Step 3: Complete Registration Process
+Follow the registration process by providing necessary information such as name, email, phone number, and other required fields.
+
+### Step 4: Review Terms",0.17210682492581603,0.10089020771513353,0.001213715469136938,create_account
+where can i report issues with payment,payment_issue,PAYMENT,"To report issues with your payment, you should contact the company or service provider directly. Here are some general steps to follow:
+
+1. **Check the Company's Contact Information**: Look for an email address, phone number, and physical address on their website or in their marketing materials.
+
+2. **Contact Customer Support**: Reach out to their customer support team through the appropriate method (email, phone, chat). Provide them with as much information about the issue as possible, including details of when it occurred, what was expected, and any relevant transaction history.
+
+3. **Follow Up**: After speaking with customer",0.2336182336182336,0.10826210826210826,0.001792240456962008,You can report issues with payments directly through the store's help center or contact support via phone or email.,0.09489051094890509,0.072992700729927,1.6645527829821748e-07,You can report issues with payments directly through the store's help center or contact support via phone or email.,0.09489051094890509,0.072992700729927,1.6645527829821748e-07,report_problem
+can you help me report troubles with payment?,payment_issue,PAYMENT,"Sure, I'd be happy to assist you in reporting any issues related to payments. Please provide as much detail as possible about the problem so that we can better understand and address it. Here are some steps you can follow:
+
+1. **Check Your Account**: First, try checking your account for any errors or discrepancies. Look at transaction history, confirm the amount of the payment, and check if there were any transactions made on behalf of your account.
+
+2. **Contact Your Bank/Financial Institution**: If you're unsure about what's happening, contact your bank or financial institution directly. They should have",0.20224719101123592,0.0898876404494382,0.0008302891329226237,I'm here to assist! Please provide more details about your issue so I can better help you.,0.029411764705882353,0.022058823529411766,1.3526804132087083e-08,I'm here to assist! Please provide more details about your issue so I can better help you.,0.029411764705882353,0.022058823529411766,1.3526804132087083e-08,report_problem
+can ya help me to send some feedback about a service,review,FEEDBACK,"Of course! I'd be happy to help you provide feedback on the service. Please let me know what aspect of the service you would like to comment on, and I'll do my best to assist you.",0.08823529411764706,0.05882352941176471,7.446366527963303e-05,I'm here to assist you! Please go ahead and share your thoughts and any suggestions for improvement regarding the service.,0.03921568627450981,0.03921568627450981,4.1445380416080337e-07,I'm here to assist you! Please go ahead and share your thoughts and any suggestions for improvement regarding the service.,0.03921568627450981,0.03921568627450981,4.1445380416080337e-07,feedback_request
+show me in which situations can I ask for reimbursements,check_refund_policy,REFUND,"There are several situations where you might be able to request reimbursement from your company or organization:
+
+1. **Travel Expenses**: If you travel for work-related purposes, such as attending meetings, conferences, or training sessions, you may be entitled to reimbursement for expenses like airfare, hotel stays, and meals.
+
+2. **Business Travel Costs**: If you travel on business trips that are not part of your regular job duties but are related to your work responsibilities, you might be eligible for reimbursement for costs incurred during these trips.
+
+3. **Equipment and Supplies**: You may receive equipment or supplies for use in",0.16959064327485382,0.09941520467836257,0.0017102760457528585,"In certain circumstances, you might need to seek reimbursement for your purchase. Here are some common scenarios:
+
+1. **Defective Products**: If you receive a product that is not as described or does not work properly, you can request a refund or exchange based on the manufacturer's return policy.
+
+2. **Incorrect Shipping**: If you received the wrong item or one that doesn't match what was ordered, you can usually get a refund or exchange without additional charges.
+
+3. **Warranty Issues**: If you encounter issues with a product under warranty, such as non-functioning parts or defects, you can",0.21700879765395895,0.10557184750733137,0.0034560976154566574,"In certain circumstances, you might need to seek reimbursement for your purchase. Here are some common scenarios:
+
+1. **Defective Products**: If you receive a product that is not as described or does not work properly, you can request a refund or exchange based on the manufacturer's return policy.
+
+2. **Incorrect Shipping**: If you received the wrong item or one that doesn't match what was ordered, you can usually get a refund or exchange without additional charges.
+
+3. **Warranty Issues**: If you encounter issues with a product under warranty, such as non-functioning parts or defects, you can",0.21700879765395895,0.10557184750733137,0.0034560976154566574,reimbursement_request
+how to see ur allowed payment modalities,check_payment_methods,PAYMENT,"To view your allowed payment methods, you can follow these steps:
+
+1. Log in to your account on the website or app where you're using the service.
+2. Go to the settings or preferences section of your account.
+3. Look for an option related to ""Payment Methods"" or ""Payment Options.""
+4. Click on that option to access the list of available payment methods.
+
+If you don't see this feature, it might be because different services and platforms have their own unique ways of managing payment options. Some popular online services like PayPal, Stripe, and Square often provide detailed information about their",0.22969187675070027,0.09523809523809523,0.0009180221842552326,"To view the payment methods accepted by your store, you should check the ""Payment Methods"" section of the store's website or app. This information is typically displayed prominently on the checkout page, where customers can choose from various options such as credit/debit cards, digital wallets, bank transfers, gift cards, and store credits. If these details are not immediately clear, you might need to navigate to the ""Account Settings"" or ""Preferences"" section to access them. Ensure that the list includes all the payment methods that are currently supported by your store.",0.30057803468208094,0.16184971098265893,0.0021431429365130496,"To view the payment methods accepted by your store, you should check the ""Payment Methods"" section of the store's website or app. This information is typically displayed prominently on the checkout page, where customers can choose from various options such as credit/debit cards, digital wallets, bank transfers, gift cards, and store credits. If these details are not immediately clear, you might need to navigate to the ""Account Settings"" or ""Preferences"" section to access them. Ensure that the list includes all the payment methods that are currently supported by your store.",0.30057803468208094,0.16184971098265893,0.0021431429365130496,view_payment_options
+need help seeing the early exig fee,check_cancellation_fee,CANCEL,"I'm sorry, but I am not sure what you mean by ""seeing the early exig fee"". Can you please provide more information or context?",0.03717472118959108,0.03717472118959108,9.104652262169091e-07,"The ""Early Exig Fee"" is a specific type of charge that appears in some billing systems. It's typically associated with fees charged at the time of purchase, often due to unexpected costs incurred during the transaction process. This fee can be deducted immediately upon placing an order and is usually non-refundable unless there was a mistake in the processing of the transaction.
+
+If you're encountering issues related to the Early Exig Fee, here’s how you might proceed:
+
+### Identification
+1. **Identify the Charge**: The charge should appear as ""Early Exig Fee"" or something similar depending on",0.1924198250728863,0.11661807580174927,0.0014572146498631237,"The ""Early Exig Fee"" is a specific type of charge that appears in some billing systems. It's typically associated with fees charged at the time of purchase, often due to unexpected costs incurred during the transaction process. This fee can be deducted immediately upon placing an order and is usually non-refundable unless there was a mistake in the processing of the transaction.
+
+If you're encountering issues related to the Early Exig Fee, here’s how you might proceed:
+
+### Identification
+1. **Identify the Charge**: The charge should appear as ""Early Exig Fee"" or something similar depending on",0.1924198250728863,0.11661807580174927,0.0014572146498631237,support_request
+I am waiting for a restitution of {{Currency Symbol}}{{Refund Amount}},track_refund,REFUND,"Hello! I'm sorry to hear that you're experiencing issues with your refund. Can you please provide me with the following information:
+
+1. The currency symbol (e.g., $, €, £)
+2. The amount of the refund you received
+
+Once I have this information, I can assist you in resolving any issues you may be facing. Please let me know if you need help with anything else.",0.11627906976744186,0.06976744186046513,0.00041934415921450425,"To receive your refund, please follow these steps:
+
+1. Ensure you have the correct order number and the date of purchase.
+2. Verify if the item is still defective or if it has been used.
+3. Contact our support team with the details mentioned above.
+4. They will process your refund according to the guidelines provided.
+
+Please note that refunds might take up to 12 business days from the time they are processed.",0.23863636363636365,0.11363636363636363,0.004969976198599906,"To receive your refund, please follow these steps:
+
+1. Ensure you have the correct order number and the date of purchase.
+2. Verify if the item is still defective or if it has been used.
+3. Contact our support team with the details mentioned above.
+4. They will process your refund according to the guidelines provided.
+
+Please note that refunds might take up to 12 business days from the time they are processed.",0.23863636363636365,0.11363636363636363,0.004969976198599906,refund_request
+how to shop a few of ur article,place_order,ORDER,"I'm sorry, but I don't have any specific articles or products that I can recommend for shopping. As an AI language model, my knowledge is based on the information available in my training data and I am not able to browse online stores or provide personalized recommendations.
+
+If you're looking for general advice on how to shop, here are some tips:
+
+1. Set a budget: Before you start shopping, decide how much money you want to spend on your purchases.
+
+2. Research before buying: Look up reviews from other customers, check product descriptions carefully, and compare prices with similar items.
+
+3.",0.17341040462427743,0.09826589595375723,0.000959497960858603,"I'm sorry, but I don't have access to specific articles or products you're referring to. Can you please provide more details about what kind of product or article you'd like information on? This will help me give you more accurate and helpful advice.",0.08304498269896193,0.04152249134948097,6.121780704175418e-05,"I'm sorry, but I don't have access to specific articles or products you're referring to. Can you please provide more details about what kind of product or article you'd like information on? This will help me give you more accurate and helpful advice.",0.08304498269896193,0.04152249134948097,6.121780704175418e-05,purchase_product
+I don't know what I have to do to remove my platinum account,delete_account,ACCOUNT,"If you're unable to access your Platinum account, there could be several reasons for this issue. Here are some steps you can take:
+
+1. Check the login details: Make sure you've entered the correct username and password.
+
+2. Try logging in from different devices or browsers: Sometimes, issues with accounts may occur due to browser compatibility problems. Try logging in on another device or using a different web browser.
+
+3. Contact your bank's customer service: If you're still unable to log in, it might be an issue with your bank's system. You should contact their customer service team to resolve",0.22159090909090906,0.07954545454545454,0.001610862829804926,"To remove your Platinum Account, please follow these steps:
+
+1. **Verify Identity**: Ensure you are accessing this feature from a legitimate source. You can do so by verifying your identity through our standard account recovery process.
+
+2. **Identify Right Being Exercised**: In this case, you want to delete your account.
+
+3. **Log Request**: Record the request in the system, indicating that you wish to delete your account.
+
+4. **Route Deletion Request**: Route the deletion request to the appropriate department responsible for handling deletions.
+
+5. **Confirm Action**: After receiving confirmation, provide",0.2908011869436202,0.142433234421365,0.001665032084327992,"To remove your Platinum Account, please follow these steps:
+
+1. **Verify Identity**: Ensure you are accessing this feature from a legitimate source. You can do so by verifying your identity through our standard account recovery process.
+
+2. **Identify Right Being Exercised**: In this case, you want to delete your account.
+
+3. **Log Request**: Record the request in the system, indicating that you wish to delete your account.
+
+4. **Route Deletion Request**: Route the deletion request to the appropriate department responsible for handling deletions.
+
+5. **Confirm Action**: After receiving confirmation, provide",0.2908011869436202,0.142433234421365,0.001665032084327992,account_management
+need assistance changing the details on my profile,edit_account,ACCOUNT,"Sure, I'd be happy to help you change your profile information! Please provide me with the necessary details so that we can proceed.",0.05166051660516605,0.02952029520295203,1.0019837377729772e-06,"To change your profile information, please follow these steps:
+
+1. Ensure you have verified your identity by logging into your account.
+2. Go to the ""Profile"" section of your account settings.
+3. Click on the ""Edit Profile"" option.
+4. Update your personal details according to the new information provided.
+5. Save the changes.
+
+If you need further assistance, feel free to reach out to our support team.",0.178343949044586,0.08280254777070063,0.0007257085887172975,"To change your profile information, please follow these steps:
+
+1. Ensure you have verified your identity by logging into your account.
+2. Go to the ""Profile"" section of your account settings.
+3. Click on the ""Edit Profile"" option.
+4. Update your personal details according to the new information provided.
+5. Save the changes.
+
+If you need further assistance, feel free to reach out to our support team.",0.178343949044586,0.08280254777070063,0.0007257085887172975,change_profile_details
+update details on gold account,edit_account,ACCOUNT,"I'm sorry, but I don't have access to real-time information or specific product updates for individual accounts like the ""Gold"" account. The term ""Gold"" can refer to different things depending on the context (e.g., financial products, membership levels in certain services). 
+
+If you're looking at a particular product or service and want to know about its current status or features, it would be best to check the official website of that product or service directly. They will typically provide the most accurate and up-to-date information.
+
+If you need help with something else, feel free to ask!",0.19428571428571426,0.09714285714285713,0.0014846078852828663,"### Gold Account Details Update Request
+
+**Customer Name:** [Insert Customer Name]
+**Account Number:** [Insert Account Number]
+
+---
+
+#### Purpose of Request
+The purpose of this update is to correct information related to the gold account associated with your account number [Insert Account Number].
+
+---
+
+#### Current Information
+Please provide the current status of the information you would like to update:
+
+1. **Name:** [Current Name]
+2. **Email Address:** [Current Email Address]
+3. **Phone Number:** [Current Phone Number]
+4. **Address:** [Current Address]
+
+---
+
+#### Desired Changes
+Please",0.16615384615384612,0.11076923076923079,0.0010206942275669806,"### Gold Account Details Update Request
+
+**Customer Name:** [Insert Customer Name]
+**Account Number:** [Insert Account Number]
+
+---
+
+#### Purpose of Request
+The purpose of this update is to correct information related to the gold account associated with your account number [Insert Account Number].
+
+---
+
+#### Current Information
+Please provide the current status of the information you would like to update:
+
+1. **Name:** [Current Name]
+2. **Email Address:** [Current Email Address]
+3. **Phone Number:** [Current Phone Number]
+4. **Address:** [Current Address]
+
+---
+
+#### Desired Changes
+Please",0.16615384615384612,0.11076923076923079,0.0010206942275669806,account_update
+I am trying to see the status of order {{Order Number}},track_order,ORDER,"Hello! I'm here to help you with your order. Can you please provide me with the Order Number that you're referring to? Once I have this information, I'll be able to assist you in checking the status of your order.",0.1444043321299639,0.06498194945848376,8.898390729861421e-05,"To find the status of your order {{Order Number}}, please provide the following information:
+
+1. Your order identifier (if available).
+2. Your registered email address.
+3. A tracking number from the carrier.
+
+Once you provide these details, we will be able to track the progress of your order and inform you of any changes in status. Please note that it may take up to 24 hours for the tracking information to become active after a label is generated.",0.28205128205128205,0.14743589743589744,0.01319923629140452,"To find the status of your order {{Order Number}}, please provide the following information:
+
+1. Your order identifier (if available).
+2. Your registered email address.
+3. A tracking number from the carrier.
+
+Once you provide these details, we will be able to track the progress of your order and inform you of any changes in status. Please note that it may take up to 24 hours for the tracking information to become active after a label is generated.",0.28205128205128205,0.14743589743589744,0.01319923629140452,track_order
+I want help cancelling my subscription to your newsletter,newsletter_subscription,SUBSCRIPTION,Hello! I'm sorry to hear that you're having trouble canceling your subscription to our newsletter. Can you please provide me with some more information? What is the name of the newsletter and what platform or service do you use to subscribe to it?,0.09454545454545454,0.06545454545454546,8.947353808341847e-05,"To cancel your subscription to our newsletter, you have several options:
+
+1. **Cancel at Period End**: Your access will continue until the end of the current period without additional charges.
+   
+2. **Immediate Cancellation**: Your access will end immediately, but you can still receive any remaining content in that period. This option is useful if you need to stop receiving future issues.
+
+3. **Pause**: Billing will be suspended for a chosen interval and resume automatically unless cancelled.
+
+Please let me know which option you prefer so I can proceed with the cancellation.",0.3052959501557632,0.2118380062305296,0.018487821815855048,"To cancel your subscription to our newsletter, you have several options:
+
+1. **Cancel at Period End**: Your access will continue until the end of the current period without additional charges.
+   
+2. **Immediate Cancellation**: Your access will end immediately, but you can still receive any remaining content in that period. This option is useful if you need to stop receiving future issues.
+
+3. **Pause**: Billing will be suspended for a chosen interval and resume automatically unless cancelled.
+
+Please let me know which option you prefer so I can proceed with the cancellation.",0.3052959501557632,0.2118380062305296,0.018487821815855048,unsubscribe_from_newsletter
+what do I need to do to order something?,place_order,ORDER,"To place an order, you will typically follow these steps:
+
+1. **Select Your Product**: Choose the item(s) you want to purchase from the available options on the website or app.
+
+2. **Review Order Details**: Check that all details of your order are correct, including product information, quantity, and any special instructions (e.g., delivery address).
+
+3. **Add Items to Cart**: If applicable, add items to your cart for later review.
+
+4. **Proceed to Checkout**: Click on the ""Checkout"" button at the bottom of the page. This will take you through the checkout",0.20183486238532108,0.12844036697247707,0.0017633941770570873,"To place an order, you will need to provide your contact information such as name, email, and phone number. You'll also need to specify what you'd like to purchase, including any additional details like size, color, or quantity. Once you've filled out these details, you'll be prompted to choose a payment method (e.g., credit card) and complete the transaction. After placing the order, you may receive a confirmation message indicating that your order is being processed.",0.18412698412698414,0.08888888888888889,0.0005245309143254259,"To place an order, you will need to provide your contact information such as name, email, and phone number. You'll also need to specify what you'd like to purchase, including any additional details like size, color, or quantity. Once you've filled out these details, you'll be prompted to choose a payment method (e.g., credit card) and complete the transaction. After placing the order, you may receive a confirmation message indicating that your order is being processed.",0.18412698412698414,0.08888888888888889,0.0005245309143254259,order_product
+can you tell me at what time I can call customer assistance?,contact_customer_service,CONTACT,"I'm sorry, but as an AI language model, I don't have access to specific information about when customer assistance is available for your particular company or service. You may want to check the contact details provided by your company or visit their website to find out more about how and when they offer customer assistance.",0.10309278350515462,0.05498281786941582,0.00026063678114910223,Customer assistance operates from 08:00 to 20:00 weekdays and 10:00 to 18:00 weekends in your local business region. Please note that email and ticket support are available 24/7 and will be responded to during staffed hours.,0.23272727272727275,0.1890909090909091,0.0006952609019540494,Customer assistance operates from 08:00 to 20:00 weekdays and 10:00 to 18:00 weekends in your local business region. Please note that email and ticket support are available 24/7 and will be responded to during staffed hours.,0.23272727272727275,0.1890909090909091,0.0006952609019540494,ask_call_time
+how can I purchase several of your article?,place_order,ORDER,"I'm sorry, but as an AI language model, I don't have the ability to sell or distribute any products. My purpose is to assist with answering questions and providing information on various topics. Is there anything else you would like help with?",0.0979020979020979,0.055944055944055944,6.520805664314908e-05,"To purchase multiple articles from our store, you can visit our website and add as many items to your cart as desired. Once you're ready, proceed to checkout. Please note that there might be additional fees depending on the quantity and product type.",0.09090909090909091,0.06293706293706294,7.280065169891777e-05,"To purchase multiple articles from our store, you can visit our website and add as many items to your cart as desired. Once you're ready, proceed to checkout. Please note that there might be additional fees depending on the quantity and product type.",0.09090909090909091,0.06293706293706294,7.280065169891777e-05,purchase_multiple_items
+is it possible to get rebates of money?,get_refund,REFUND,"Yes, some companies offer rebates as part of their promotions or incentives for certain purchases. These rebates can be in the form of cash back, discounts on future purchases, or other benefits. To check if your company offers any rebates, you may want to visit their website and look for information about their promotions or contact their customer service department for more details.",0.16374269005847952,0.08771929824561403,0.00019523197710618752,"Yes, it is possible to receive rebates of money.",0.020833333333333336,0.020833333333333336,2.642685412585968e-15,"Yes, it is possible to receive rebates of money.",0.020833333333333336,0.020833333333333336,2.642685412585968e-15,rebate_request
+can you help me see what hours I can call customer support?,contact_customer_service,CONTACT,"I'm sorry, but as an AI language model, I don't have access to information about your specific company's customer support hours. You may want to check the website or contact information for the company you're trying to reach out to and look for their customer service hours. If you provide more details about the company, I may be able to assist further in finding this information.",0.13157894736842105,0.08552631578947369,0.0004737399340650977,"Certainly! Customer support operates from Monday to Friday, 08:00–20:00, and weekends 10:00–18:00, in your local business region. Please note that email and ticket support are available 24/7 and answered during staffed hours.",0.24908424908424912,0.22710622710622713,0.0010496130505313356,"Certainly! Customer support operates from Monday to Friday, 08:00–20:00, and weekends 10:00–18:00, in your local business region. Please note that email and ticket support are available 24/7 and answered during staffed hours.",0.24908424908424912,0.22710622710622713,0.0010496130505313356,check_support_hours
+I need assistance to enter another shipping address,set_up_shipping_address,SHIPPING,"Sure, I'd be happy to help! To change your shipping address, please follow these steps:
+
+1. Log in to your account on the website or app where you're placing an order.
+2. Go to the ""My Account"" section and click on ""Edit Profile.""
+3. In the profile settings page, scroll down to the ""Shipping Address"" section.
+4. Click on the ""Change Shipping Address"" button.
+5. Enter your new shipping address details, including street name, apartment number (if applicable), city, state, postal code, and country.
+6. Verify that all",0.2345679012345679,0.13580246913580246,0.0019794989531259806,"To proceed, please provide the new shipping address along with any additional details such as city, state, and postal code. This information will help us ensure accurate tracking of your shipment.",0.08301886792452831,0.06792452830188679,1.752798086660438e-05,"To proceed, please provide the new shipping address along with any additional details such as city, state, and postal code. This information will help us ensure accurate tracking of your shipment.",0.08301886792452831,0.06792452830188679,1.752798086660438e-05,change_shipping_address
+order status,track_order,ORDER,"I'm sorry, but I am not able to see or access your order history. As an AI language model, I do not have direct access to information about orders placed by customers. To check the status of your order, you will need to contact the company that made the purchase and inquire about it directly. They should be able to provide you with the most up-to-date information on the status of your order.",0.21935483870967742,0.10967741935483871,0.001091860943647439,"To track your order, please provide the following information:
+
+- Order Identifier: [Your Order ID]
+- Registered Email: [Your Email Address]
+
+Once you have these details, I will assist you in finding the order's status. Please note that orders exceeding their delivery window are handled according to the shipping delays procedure.",0.20422535211267606,0.11267605633802817,0.001825258668785316,"To track your order, please provide the following information:
+
+- Order Identifier: [Your Order ID]
+- Registered Email: [Your Email Address]
+
+Once you have these details, I will assist you in finding the order's status. Please note that orders exceeding their delivery window are handled according to the shipping delays procedure.",0.20422535211267606,0.11267605633802817,0.001825258668785316,track_order
+I do not know what to do to report an error with payment,payment_issue,PAYMENT,"If you're having trouble reporting an error with your payment, there are several steps you can take:
+
+1. Check the Payment Gateway: Make sure that the payment gateway is functioning correctly and that the transaction was completed successfully.
+
+2. Contact Your Bank or Credit Card Company: If you have a bank account or credit card, contact them directly to see if they can help resolve the issue.
+
+3. Review Your Transaction History: Check your transaction history on the website where you made the purchase to see if there were any errors or issues during the transaction.
+
+4. Contact the Seller: Reach out to the seller",0.23888888888888887,0.1277777777777778,0.0017936591942406034,"If you're experiencing issues with your payment, here’s how you can proceed:
+
+1. **Check Your Account Settings**: Go to your account settings where you should see options to update your payment information. This includes verifying your address, phone number, and possibly even adding additional payment methods.
+
+2. **Review Your Order History**: Check your order history to see if there were any errors during the transaction. Look for messages indicating a declined payment or unauthorized charges.
+
+3. **Contact Support**: Reach out to the support team of the store. Provide them with all relevant details such as the date of the purchase",0.23595505617977527,0.10112359550561796,0.000865323780317276,"If you're experiencing issues with your payment, here’s how you can proceed:
+
+1. **Check Your Account Settings**: Go to your account settings where you should see options to update your payment information. This includes verifying your address, phone number, and possibly even adding additional payment methods.
+
+2. **Review Your Order History**: Check your order history to see if there were any errors during the transaction. Look for messages indicating a declined payment or unauthorized charges.
+
+3. **Contact Support**: Reach out to the support team of the store. Provide them with all relevant details such as the date of the purchase",0.23595505617977527,0.10112359550561796,0.000865323780317276,report_payment_error
+I want help restoring my user account PIN,recover_password,ACCOUNT,"To assist you in restoring your user account PIN, I'll need some additional information:
+
+1. What is the name of your account?
+2. Do you have access to any recovery options or links provided by the service provider (e.g., email, phone number)?
+3. Have you tried contacting their customer support for assistance?
+
+Please provide this information so we can proceed with the restoration process.",0.16822429906542055,0.0809968847352025,0.00028669673031369637,"To restore your user account PIN, please follow these steps:
+
+1. Go to the ""Forgot PIN"" section on our website.
+2. Follow the instructions provided there.
+3. Ensure you have the correct email associated with your account.
+4. Complete the verification process as directed.
+
+If you encounter any issues, feel free to reach out to support.",0.1414790996784566,0.090032154340836,0.0006858170856422571,"To restore your user account PIN, please follow these steps:
+
+1. Go to the ""Forgot PIN"" section on our website.
+2. Follow the instructions provided there.
+3. Ensure you have the correct email associated with your account.
+4. Complete the verification process as directed.
+
+If you encounter any issues, feel free to reach out to support.",0.1414790996784566,0.090032154340836,0.0006858170856422571,account_recovery
+what do I need to do to check the shipment options?,delivery_options,DELIVERY,"To check your shipment options, you can follow these steps:
+
+1. Log in to your account on the website or app where you placed your order.
+2. Navigate to the ""My Orders"" section.
+3. Locate and click on the specific order that needs information about its shipment.
+4. Look for an option labeled ""View Shipment Details,"" ""Track Your Order,"" or something similar.
+5. Click on this link to access detailed information about your order's shipping status.
+
+If you don't see any of these options, it might be because different websites and apps have slightly different interfaces. You",0.2462462462462462,0.1021021021021021,0.0022540280802764603,"To check the shipment options, you will need to provide the tracking number and carrier link. This information should be available from your online order history or through the carrier's website. Once you have these details, you can track the shipment and see where it is at any given point in time.",0.17421602787456447,0.1254355400696864,0.002849113412858413,"To check the shipment options, you will need to provide the tracking number and carrier link. This information should be available from your online order history or through the carrier's website. Once you have these details, you can track the shipment and see where it is at any given point in time.",0.17421602787456447,0.1254355400696864,0.002849113412858413,track_order
+help me download the bill from {{Person Name}},get_invoice,INVOICE,"I'm sorry, but I don't have access to personal information or bills of specific individuals. Can you please provide more details on how you would like assistance with downloading the bill?",0.0627177700348432,0.03484320557491289,6.869105694829581e-06,"I'm sorry, but I don't have access to personal information such as names of individuals. Please provide your name so I can assist you further.",0.021352313167259787,0.0071174377224199285,1.0073853675512061e-06,"I'm sorry, but I don't have access to personal information such as names of individuals. Please provide your name so I can assist you further.",0.021352313167259787,0.0071174377224199285,1.0073853675512061e-06,download_invoice
+I want assistance locating my invoices from {{Person Name}},check_invoice,INVOICE,Hello! I'm here to help you locate your invoices from {{Person Name}}. Can you please provide me with their name and the date range of the invoices you're looking for? This information will allow me to assist you more effectively.,0.09420289855072463,0.05797101449275363,8.462991951400913e-05,"To assist you in finding your invoices from {{Person Name}}, please provide the following details:
+
+1. Invoice Identifier: Please share the unique invoice identifier assigned to your invoice.
+2. Registered Email Address: Your registered email address will be used to send the tracking information.
+
+Once we have these details, I'll help you track the progress of your invoice shipment. Please note that it may take up to 24 hours for the tracking information to become available after the label is created.",0.24050632911392406,0.13291139240506328,0.009812402687865745,"To assist you in finding your invoices from {{Person Name}}, please provide the following details:
+
+1. Invoice Identifier: Please share the unique invoice identifier assigned to your invoice.
+2. Registered Email Address: Your registered email address will be used to send the tracking information.
+
+Once we have these details, I'll help you track the progress of your invoice shipment. Please note that it may take up to 24 hours for the tracking information to become available after the label is created.",0.24050632911392406,0.13291139240506328,0.009812402687865745,locate_invoices
+od ya deliver to {{Delivery Country}},delivery_options,DELIVERY,"I'm sorry, but I don't have access to real-time information about delivery destinations or specific countries. To get accurate and up-to-date information on delivery locations, you should check the shipping label provided by your online store or contact their customer service directly. They can provide you with the correct country for your order. If you need help with something else, feel free to ask!",0.22442244224422445,0.10561056105610561,0.0007791837098401323,"To track your order, please provide the following information:
+
+- Order Identifier: [Your Order ID]
+- Registered Email: [Your Email Address]
+
+Once you have these details, I will assist you in locating your order and providing updates on its status. Please note that orders exceeding their delivery window may follow the shipping delays procedure.",0.22377622377622383,0.11188811188811192,0.0033567837368150104,"To track your order, please provide the following information:
+
+- Order Identifier: [Your Order ID]
+- Registered Email: [Your Email Address]
+
+Once you have these details, I will assist you in locating your order and providing updates on its status. Please note that orders exceeding their delivery window may follow the shipping delays procedure.",0.22377622377622383,0.11188811188811192,0.0033567837368150104,delivery_address

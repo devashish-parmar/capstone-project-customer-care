@@ -1,0 +1,7 @@
+Metric,Baseline,Naive RAG,% Change
+Format Adherence (%),100.0,100.0,+0.0%
+ROUGE-1,0.14999229813912338,0.1601625204435342,+6.8%
+ROUGE-L,0.07790196244384917,0.09516704492960575,+22.2%
+BLEU,0.0007617103267104213,0.003145387214821853,+312.9%
+Consistency (deterministic),True,True,n/a
+Hallucination Frequency (%),16.0,24.0,+50.0%

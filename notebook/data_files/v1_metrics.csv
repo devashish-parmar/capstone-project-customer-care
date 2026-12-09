@@ -1,0 +1,2170 @@
+query,intent,category,baseline_output,naive_rag_output,retrieved_sop_context,retrieved_sources,baseline_adherent,rag_adherent,baseline_rouge1,rag_rouge1,baseline_rougeL,rag_rougeL,baseline_bleu,rag_bleu,baseline_hallucinated,rag_hallucinated
+I cannot afford order {{Order Number}},cancel_order,ORDER,I'm sorry to hear that you're unable to afford the order with Order Number {{Order Number}}. Is there anything else I can help you with?,"We apologize for the inconvenience. Please provide your payment details so we can process your order. If you have any questions or concerns, please let us know. Thank you for choosing our store.","# Payment Methods
+
+## Accepted Methods
+The store accepts major credit and debit cards, common digital wallets, and
+bank transfer for eligible regions. Gift cards and store credit can be
+combined with one other payment method at checkout. Cash on delivery is not
+offered for online orders.
+
+## Authorization vs Capture
+At checkout the payment is authorized (a temporary hold) and only captured
+when the order ships. A visible pending hold that does not match the final
+total is normal and resolves within 3–5 business days; explain this before
+treating it as a billing dispute.
+
+## Failed Or Declined Payments
+Common causes: insufficient funds, an expired card, a billing-address
+mismatch, or the bank's fraud screening. Advise the customer to verify card
+details and contact their bank if the decline persists. Never ask the
+customer to send full card numbers or security codes through chat or email.
+
+## Updating Payment Details
+Customers update saved payment methods in account settings. For a failed
+subscription renewal, updating the method and retrying restores the
+subscription without creating a new one.
+
+## Currency And Fees
+Charges are billed in the store's listed currency. Foreign-exchange
+conversion or international fees are set by the customer's bank and are not
+controlled or refundable by support.
+
+## Agent Steps
+1. Verify identity before discussing any payment record.
+2. Identify whether the issue is an authorization hold, a decline, or a true
+   charge problem.
+3. For declines, guide a safe retry; for charge problems, follow billing
+   disputes.
+4. Escalate suspected fraud through the escalation matrix.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/payment_methods.md'],True,True,0.0711743772241993,0.07665505226480837,0.042704626334519574,0.05574912891986063,2.2140622880438535e-06,1.1379373605873044e-05,False,False
+I need assistance to enter another shipping address,set_up_shipping_address,SHIPPING,"Sure, I'd be happy to help! To change your shipping address, please follow these steps:
+
+1. Log in to your account on the website or app where you're placing an order.
+2. Go to the ""My Account"" section and click on ""Edit Profile.""
+3. In the profile page, scroll down to the ""Shipping Address"" section.
+4. Click on the ""Change Shipping Address"" button.
+5. Enter your new shipping address details, including street name, apartment number (if applicable), city, state, and zip code.
+6. Review your information and make sure","To proceed, please provide your current shipping address along with any additional details such as city, state, zip code, and country. This information will help us ensure accurate tracking of your package. Once you've provided these details, we'll be able to update your shipping address accordingly. Please note that changes may require re-labeling and could affect the estimated delivery date. Thank you for understanding.","# Order Tracking
+
+## Scope
+Helps customers locate an order and interpret its status. Orders that have
+clearly exceeded their delivery window follow the shipping delays procedure.
+
+## Order States
+- **Processing:** payment confirmed, not yet packed.
+- **Preparing to ship:** packed, awaiting carrier pickup.
+- **In transit:** carrier has the parcel; tracking events update as it moves.
+- **Out for delivery:** on the vehicle for delivery that day.
+- **Delivered:** carrier marked the parcel delivered.
+- **Exception:** address issue, failed delivery, or held parcel needing
+  action.
+
+## Finding The Order
+Locate the order by its identifier and the registered email. Provide the
+tracking number and carrier link. Tracking can take up to 24 hours to show
+the first scan after a label is created, so a label with no movement on day
+one is expected, not lost.
+
+## ""Delivered But Not Received""
+1. Confirm the shipping address on the order.
+2. Ask the customer to check with neighbors, household members, and safe
+   drop-off spots, and to allow 24 hours, as carriers sometimes scan early.
+3. If still missing, open a carrier investigation and offer a replacement or
+   refund per the shipping delays and refund procedures.
+
+## Exceptions
+For address errors caught before delivery, attempt an address correction with
+the carrier. For held parcels, relay the action the customer must take.
+
+## Communication
+Always leave the customer with the tracking reference, the current state in
+plain language, and a clear next step or follow-up time.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/order_tracking.md'],True,True,0.23384615384615387,0.13953488372093023,0.13538461538461535,0.07973421926910297,0.002019054637689356,0.0005983845917720941,True,False
+need assistance changing the details on my profile,edit_account,ACCOUNT,"Sure, I'd be happy to help you change your profile details! Could you please provide me with some more information? What specific changes would you like to make to your profile? Are there any particular fields that need updating (e.g., name, email address, phone number)? Please let me know so I can assist you better.","To assist you in changing your profile details, please follow these steps:
+
+1. Ensure you have verified your identity by logging into your account and following our account recovery process.
+2. Once logged in, navigate to the section where you can update your personal information.
+3. Select the option to change your profile details.
+4. Enter the new information provided by the system.
+5. Review all changes to ensure accuracy.
+6. Submit the changes.
+
+Please note that we will log this request and handle it according to our standard procedures. If there are any issues during the process, we will provide feedback to","# Data Privacy
+
+## Scope
+Covers customer requests about their personal data: what is held, access
+copies, correction, deletion, marketing preferences, and concerns about how
+data is used.
+
+## Core Principles
+Collect only what is needed, use it only for stated purposes, and never share
+customer data with unauthorized parties. Agents access customer records only
+to resolve the customer's own request.
+
+## Data Subject Requests
+- **Access:** the customer may request a copy of their personal data.
+  Fulfilled within the statutory window after identity verification.
+- **Correction:** inaccurate details are updated through the verified-change
+  workflow.
+- **Deletion:** account and personal data are deleted on request, except
+  records that must be retained for legal, tax, or fraud-prevention reasons;
+  explain any such retention plainly.
+- **Marketing opt-out:** honored promptly and does not affect essential
+  service messages such as order or security notifications.
+
+## Verification And Safety
+Always verify identity before discussing or changing any personal data, using
+the account recovery standards. Never confirm whether an account exists to an
+unverified caller, and never send personal data to an unverified address.
+
+## Incidents
+Any suspected exposure or unauthorized access to personal data is a P1 under
+the escalation matrix: route immediately to the security queue and avoid
+speculative statements to the customer until the incident lead responds.
+
+## Agent Steps
+1. Verify identity.
+2. Identify the specific right being exercised.
+3. Log the request and route deletion or access requests to the privacy
+   workflow with the statutory deadline noted.
+4. Confirm the action and timeline in writing.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/data_privacy.md'],True,True,0.10526315789473685,0.21714285714285717,0.039473684210526314,0.10857142857142858,0.00015002277103493293,0.002360427476394436,False,True
+I do not know what I have to do to speak with an operator,contact_human_agent,CONTACT,"If you're having trouble speaking with an operator, there are several things you can try:
+
+1. **Check Your Phone Settings**: Make sure your phone is set up correctly for voice calls and that the call forwarding feature is turned off if it's enabled.
+
+2. **Try Different Numbers**: Sometimes, simply trying different numbers or calling from a different location might help connect you to an operator.
+
+3. **Wait Longer**: If you've just called, wait a bit before trying again. Operators may be busy during peak hours.
+
+4. **Use a Different Operator**: Try calling from a different carrier (","To speak with an operator, please provide your contact information such as phone number or email address. Once you've provided that information, an operator will be able to assist you. Please note that operators are available during their working hours.","# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/escalation_matrix.md'],True,True,0.1142857142857143,0.05447470817120622,0.06984126984126983,0.031128404669260697,0.0008926150773178412,5.661507612493135e-05,True,False
+I have problems entering a different shipping address,set_up_shipping_address,SHIPPING,"If you're having trouble entering a different shipping address, there could be several reasons for this issue. Here are some steps to help you resolve it:
+
+1. **Check Your Shipping Address**: Ensure that the address you're trying to use is correct and matches exactly with your account information.
+
+2. **Clear Cache or Cookies**: Sometimes, clearing your browser's cache or cookies can fix issues related to form submissions. Try logging out of your account and then logging back in again.
+
+3. **Try Using a Different Browser**: If you’re using one specific browser (e.g., Chrome), try switching to","If you're having issues entering a different shipping address, please try the following steps:
+
+1. Ensure that the new address is spelled correctly and matches exactly what's listed on your account.
+2. Double-check that there are no typos or extra spaces in the address field.
+3. Try clearing the address field and re-entering it from scratch.
+4. Contact our support team via the provided contact information if the problem persists.
+
+Please provide us with any additional details about the error, such as when it occurred and how often it happens, so we can better assist you.","# Order Tracking
+
+## Scope
+Helps customers locate an order and interpret its status. Orders that have
+clearly exceeded their delivery window follow the shipping delays procedure.
+
+## Order States
+- **Processing:** payment confirmed, not yet packed.
+- **Preparing to ship:** packed, awaiting carrier pickup.
+- **In transit:** carrier has the parcel; tracking events update as it moves.
+- **Out for delivery:** on the vehicle for delivery that day.
+- **Delivered:** carrier marked the parcel delivered.
+- **Exception:** address issue, failed delivery, or held parcel needing
+  action.
+
+## Finding The Order
+Locate the order by its identifier and the registered email. Provide the
+tracking number and carrier link. Tracking can take up to 24 hours to show
+the first scan after a label is created, so a label with no movement on day
+one is expected, not lost.
+
+## ""Delivered But Not Received""
+1. Confirm the shipping address on the order.
+2. Ask the customer to check with neighbors, household members, and safe
+   drop-off spots, and to allow 24 hours, as carriers sometimes scan early.
+3. If still missing, open a carrier investigation and offer a replacement or
+   refund per the shipping delays and refund procedures.
+
+## Exceptions
+For address errors caught before delivery, attempt an address correction with
+the carrier. For held parcels, relay the action the customer must take.
+
+## Communication
+Always leave the customer with the tracking reference, the current state in
+plain language, and a clear next step or follow-up time.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/order_tracking.md'],True,True,0.2208955223880597,0.23952095808383236,0.0955223880597015,0.11377245508982037,0.0008822469653246924,0.0009405411173417281,False,True
+help me cancel my subscriptiopn to ur newsletter,newsletter_subscription,SUBSCRIPTION,"I'm sorry, but as an AI language model, I don't have access to your personal information or subscriptions. Can you please provide more details on how you would like to proceed with cancelling your subscription?","I'm sorry, but I can't assist with that. If you have any other questions or need help with something else, feel free to ask!","# Subscription Cancellation
+
+## Scope
+Covers customers who want to cancel a recurring subscription, pause it, or
+stop auto-renewal. Refunds for already-billed periods follow the refund
+policy.
+
+## Cancellation Options
+- **Cancel at period end (default):** access continues until the paid period
+  expires; no further charges occur.
+- **Immediate cancellation:** access ends now; eligible unused time may be
+  refunded only where the plan terms or local law require it.
+- **Pause:** billing suspends for a chosen interval and resumes automatically
+  unless cancelled.
+
+## Auto-Renewal
+Auto-renewal is on by default. Disabling it keeps the subscription active
+through the current period and prevents the next charge. Confirm to the
+customer the exact date the final access ends.
+
+## Retention
+Offering a pause or a downgrade is acceptable when the customer's concern is
+price or temporary non-use. Do not apply pressure, and always honor a clear
+cancellation request even if a retention offer was declined.
+
+## Agent Steps
+1. Verify identity and locate the active subscription.
+2. Confirm which option the customer wants and the effective date.
+3. Process the change and disable auto-renewal if requested.
+4. Send written confirmation including the last day of access and whether any
+   refund applies.
+5. Log the cancellation reason.
+
+## Communication
+Acknowledge the request promptly, avoid dark patterns, and never silently
+keep a subscription active after a cancellation request. Escalate billing
+conflicts arising from cancellation via the escalation matrix.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/subscription_cancellation.md'],True,True,0.0599250936329588,0.03125,0.0449438202247191,0.015625,2.7737917683649437e-05,1.7204970690573282e-06,False,False
+ohw do I check how soon can I expect the item?,delivery_period,DELIVERY,"To check when you can expect your item, please provide me with the following information:
+
+1. The order or transaction ID (if applicable)
+2. Your shipping address and delivery preferences (e.g., standard, expedited, international)
+
+Once I have this information, I'll be able to help you determine an estimated delivery date based on the shipping method chosen at checkout. Please note that actual delivery times may vary depending on factors such as postal services in different countries or regions.","To check when you can expect your item, please look at the latest carrier scan and the current status from the warehouse. If the package is still in transit but delayed, we recommend checking again after 24-48 hours to see if there's any progress. If the package hasn't moved for over five business days, consider offering a replacement shipment or a full refund. Keep in mind that due to potential delays caused by weather, customs, or seasonal surges, we might need to provide a new estimate based on the actual situation. Please note that we cannot guarantee a specific delivery date,","# Shipping Delays
+
+## Scope
+This procedure covers orders that have shipped but are running behind the
+estimated delivery date, as well as orders stuck in a pre-shipment state.
+
+## Standard Timelines
+Domestic orders deliver within 3–7 business days; international orders within
+10–21 business days. An order is only considered ""delayed"" once it has passed
+the upper bound of its quoted window. Carrier scans can lag reality by up to
+24 hours, so a single stale tracking event is not by itself a delay.
+
+## Agent Steps
+1. Confirm the order identifier and the original estimated window.
+2. Check the latest carrier scan and the warehouse dispatch status.
+3. If the parcel is in transit but late, open a carrier trace and tell the
+   customer to expect an update within 24–48 hours.
+4. If the parcel shows no movement for more than 5 business days, treat it as
+   potentially lost and offer a replacement shipment or a full refund.
+5. For weather, customs, or peak-season backlogs, explain the cause and give a
+   realistic revised estimate rather than a guaranteed date.
+
+## Compensation
+For significant delays the customer may be offered expedited reshipment at no
+cost, a shipping-fee refund, or a goodwill credit. Goodwill credit beyond the
+standard threshold requires supervisor approval per the escalation matrix.
+
+## Communication
+Acknowledge the inconvenience, give one clear next step, and avoid promising
+delivery dates that depend on third-party carriers. Always leave the customer
+with a tracking reference and a follow-up timeframe.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/shipping_delays.md'],True,True,0.23100303951367784,0.3286118980169972,0.0911854103343465,0.2322946175637394,0.0010482536591800635,0.037933815328388444,False,False
+"I have got to edit my goddamn account, could you help me?",edit_account,ACCOUNT,Of course! I'd be happy to assist you with editing your account. Could you please provide more details on what specific changes or edits you need to make? This will help me better understand the situation and provide you with the most accurate assistance possible.,Of course! I'm here to assist you. Could you please provide more details so that I can understand your situation better?,"# Password Reset
+
+## Scope
+This covers the routine case of a customer who knows their account email but
+has forgotten or wants to change their password. Lockouts, lost email access,
+or suspected compromise follow the account recovery procedure instead.
+
+## Self-Service Flow
+Direct the customer to the ""Forgot password"" link on the sign-in page. A reset
+email is sent to the registered address and the link is valid for 60 minutes
+and single use. Advise checking spam folders and allowing a few minutes for
+delivery.
+
+## Common Failure Points
+- **No email received:** confirm the spelling of the registered address,
+  resend once, and check the address is not an unverified alias.
+- **Link expired or already used:** generate a fresh reset; old links
+  intentionally stop working for security.
+- **Reset succeeds but sign-in still fails:** confirm the customer is using
+  the updated password and not a saved browser autofill of the old one.
+
+## Password Requirements
+Minimum 10 characters with a mix of letter case and at least one number or
+symbol. Reused or breached passwords are rejected. Encourage a password
+manager and two-factor authentication.
+
+## Agent Steps
+1. Confirm the registered email.
+2. Trigger or guide the self-service reset; do not set a password on the
+   customer's behalf.
+3. If delivery fails repeatedly, verify the address health and escalate to
+   account recovery.
+4. Confirm the customer can sign in before closing.
+
+## Communication
+Keep it brief and reassuring. Never ask the customer to send their password,
+and never share a one-time link through an unverified channel.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/password_reset.md'],True,True,0.07973421926910298,0.02166064981949458,0.05980066445182724,0.02166064981949458,6.230951138228346e-05,1.363374639096567e-07,False,False
+close {{Account Type}} account,delete_account,ACCOUNT,"I'm sorry, but I don't see an option to close an account in your message. Can you please provide more information or context so that I can better understand what you're trying to do?","The issue you're experiencing seems to be related to an account type specific problem. Please try the following troubleshooting steps:
+
+1. **Capture the Exact Symptom**: Describe what happened in detail, including if it was reproducible.
+2. **Record Environment**: Note the app or browser version, OS, and device used.
+3. **Try Standard Recovery Sequence**:
+    - Update to the latest version of the app.
+    - Restart the app.
+    - Clear cache.
+    - Retry on another network or device.
+4. **Confirm Known Incident Status Dashboard**: Check if there's a known incident","# Technical Troubleshooting
+
+## Scope
+Covers product and platform technical issues: app crashes, login failures
+caused by the client, sync errors, broken features, errors on checkout, and
+performance problems. Account access policy questions follow account recovery.
+
+## First-Line Steps
+1. Capture the exact symptom, when it started, and whether it is reproducible.
+2. Record environment: app or browser version, operating system, and device.
+3. Try the standard recovery sequence: update to the latest version, restart
+   the app, clear cache, and retry on another network or device.
+4. Confirm whether the issue is account-specific or affects all users (check
+   the status dashboard for a known incident).
+
+## Crashes And Errors
+For repeatable crashes, collect the action that triggers it and any error
+code or screenshot. For checkout or payment errors, do not retry charges
+repeatedly — confirm whether any charge actually posted before advising a
+second attempt.
+
+## Data And Sync
+If data is missing or not syncing, avoid destructive steps (reinstall,
+account reset) until a backup or server-side copy is confirmed, to prevent
+permanent loss.
+
+## Escalation To Engineering
+Escalate when: the issue is reproducible after first-line steps, multiple
+customers report the same symptom, data loss is involved, or a security flaw
+is suspected. Provide the reproduction steps, environment, and timestamps so
+engineering can act without re-contacting the customer.
+
+## Communication
+Give one clear instruction at a time, set expectations for investigation
+time, and never blame the customer. Follow the escalation matrix for severity
+and routing.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/technical_troubleshooting.md'],True,True,0.07142857142857144,0.37082066869300917,0.04285714285714286,0.2917933130699088,1.7445947024997938e-05,0.01907429485559339,False,False
+I want to update my user profile,edit_account,ACCOUNT,"Sure, I'd be happy to help you update your user profile! Could you please provide me with some more information about what specific changes or updates you would like to make?","To update your user profile, please click on the ""Profile"" option from the navigation menu. This will take you to your personal information section where you can edit your name, contact details, and other relevant fields as needed. Make sure to save any changes you make.","# Password Reset
+
+## Scope
+This covers the routine case of a customer who knows their account email but
+has forgotten or wants to change their password. Lockouts, lost email access,
+or suspected compromise follow the account recovery procedure instead.
+
+## Self-Service Flow
+Direct the customer to the ""Forgot password"" link on the sign-in page. A reset
+email is sent to the registered address and the link is valid for 60 minutes
+and single use. Advise checking spam folders and allowing a few minutes for
+delivery.
+
+## Common Failure Points
+- **No email received:** confirm the spelling of the registered address,
+  resend once, and check the address is not an unverified alias.
+- **Link expired or already used:** generate a fresh reset; old links
+  intentionally stop working for security.
+- **Reset succeeds but sign-in still fails:** confirm the customer is using
+  the updated password and not a saved browser autofill of the old one.
+
+## Password Requirements
+Minimum 10 characters with a mix of letter case and at least one number or
+symbol. Reused or breached passwords are rejected. Encourage a password
+manager and two-factor authentication.
+
+## Agent Steps
+1. Confirm the registered email.
+2. Trigger or guide the self-service reset; do not set a password on the
+   customer's behalf.
+3. If delivery fails repeatedly, verify the address health and escalate to
+   account recovery.
+4. Confirm the customer can sign in before closing.
+
+## Communication
+Keep it brief and reassuring. Never ask the customer to send their password,
+and never share a one-time link through an unverified channel.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/password_reset.md'],True,True,0.04181184668989547,0.07973421926910298,0.0348432055749129,0.05980066445182724,5.634415704847628e-06,0.00011912928545256636,False,False
+is it possible to create a standard account?,create_account,ACCOUNT,"Yes, you can create a standard account on many websites and services. To do so, follow these general steps:
+
+1. **Visit the Website**: Go to the website where you want to create an account.
+
+2. **Click on ""Create Account"" or ""Sign Up""**: Look for options like ""Create Account,"" ""Sign Up,"" or similar terms in the navigation bar or footer of the site.
+
+3. **Enter Your Personal Information**:
+   - **Username/Email Address**: Choose a unique username that is easy to remember but not easily guessable.
+   - **Password**: Create","Yes, it is possible to create a standard account. Please follow these steps:
+
+1. Verify your identity by providing necessary information.
+2. Choose a username and password.
+3. Set up email and phone number for account recovery.
+4. Complete the registration process.
+
+Once you have completed these steps, you will have a fully functional account ready for use.","# Data Privacy
+
+## Scope
+Covers customer requests about their personal data: what is held, access
+copies, correction, deletion, marketing preferences, and concerns about how
+data is used.
+
+## Core Principles
+Collect only what is needed, use it only for stated purposes, and never share
+customer data with unauthorized parties. Agents access customer records only
+to resolve the customer's own request.
+
+## Data Subject Requests
+- **Access:** the customer may request a copy of their personal data.
+  Fulfilled within the statutory window after identity verification.
+- **Correction:** inaccurate details are updated through the verified-change
+  workflow.
+- **Deletion:** account and personal data are deleted on request, except
+  records that must be retained for legal, tax, or fraud-prevention reasons;
+  explain any such retention plainly.
+- **Marketing opt-out:** honored promptly and does not affect essential
+  service messages such as order or security notifications.
+
+## Verification And Safety
+Always verify identity before discussing or changing any personal data, using
+the account recovery standards. Never confirm whether an account exists to an
+unverified caller, and never send personal data to an unverified address.
+
+## Incidents
+Any suspected exposure or unauthorized access to personal data is a P1 under
+the escalation matrix: route immediately to the security queue and avoid
+speculative statements to the customer until the incident lead responds.
+
+## Agent Steps
+1. Verify identity.
+2. Identify the specific right being exercised.
+3. Log the request and route deletion or access requests to the privacy
+   workflow with the statutory deadline noted.
+4. Confirm the action and timeline in writing.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/data_privacy.md'],True,True,0.1987951807228916,0.15081967213114755,0.08433734939759036,0.09180327868852459,0.0012095756396320312,0.00039286098341640867,False,False
+need to write a review about ur company how can i do it,review,FEEDBACK,"Sure, I'd be happy to help you write a review! Here's an example of what your review might look like:
+
+---
+
+**Title: Exceptional Customer Service and Products**
+
+I recently had the pleasure of using [Company Name]'s products/services, and I must say that my experience was nothing short of exceptional.
+
+Firstly, let me start by praising their customer service. The team at [Company Name] is incredibly responsive and knowledgeable. Whenever I had any questions or needed assistance with my order, they were always there to help. Their quick response times and friendly demeanor made for a very positive","To write a review about your company, you could start by identifying what aspects of their services or products are most important to you. Consider factors such as quality, reliability, customer service, pricing, and any unique features they offer. Next, gather specific examples from your experience that highlight these points positively. For instance, if you're reviewing a product, describe how it met your needs efficiently and effectively. If it's a service, explain how well their staff handled your inquiry or issue. Be honest but also consider providing some context on why those experiences were particularly positive. Finally, conclude by expressing your overall","# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/escalation_matrix.md'],True,True,0.13924050632911392,0.08750000000000001,0.0759493670886076,0.05625,0.0009071339045635169,0.0009028757183943157,False,False
+how can I find bill #00108?,check_invoice,INVOICE,"To find Bill #00108, you can follow these steps:
+
+1. **Check Your Receipt**: If you have an online or in-store purchase receipt, look for the transaction number on it.
+
+2. **Contact Your Bank/Financial Institution**: Reach out to your bank or financial institution where the transaction was made. They should be able to provide information about the specific transaction and its associated bill number.
+
+3. **Review Your Account Statements**: Check any statements from your bank or credit card company that might contain details about the transaction.
+
+4. **Use Online Banking Services**: Log into your","To find Bill #00108, you should start by checking your account statements or invoices. Look for any transactions labeled ""Bill"" followed by the specific number. You might also check your email inbox for any confirmation emails related to the transaction. Additionally, if you have access to your account management portal, navigate there and look under the ""Transactions"" section where bills would typically be listed. If none of these methods yield the information, consider reaching out to your support team who may have more detailed records accessible through their systems.","# Billing Disputes
+
+## Scope
+Use this when a customer questions a charge: an amount they do not recognize,
+a charge larger than expected, a duplicate charge, or a charge after they
+believed a service had ended. Refund eligibility itself is governed by the
+refund policy; this procedure focuses on investigating the charge.
+
+## Triage
+1. Identify the exact charge: date, amount, and descriptor.
+2. Match it to an order, subscription renewal, tax/shipping component, or
+   pre-authorization hold.
+3. Distinguish a true duplicate from a pending authorization that will drop
+   off automatically within 3–5 business days.
+
+## Common Causes
+- **Pre-authorization holds:** temporary and release on their own; explain
+  rather than refund.
+- **Proration:** plan changes mid-cycle create a partial line item.
+- **Tax or shipping:** shown separately from the item subtotal.
+- **Genuine duplicate or system error:** reverse promptly and prioritize.
+
+## Resolution
+Confirmed billing errors and duplicates are corrected and refunded to the
+original payment method within 3–5 business days. If the customer initiated a
+chargeback with their bank, do not also issue a manual refund — coordinate
+through the payments team to avoid a double credit.
+
+## Agent Steps
+1. Verify identity per account recovery standards before discussing charges.
+2. Explain the charge clearly or open a correction.
+3. Provide a reference number and the expected resolution timeline.
+4. Log the dispute reason for financial reporting.
+
+## Escalation
+Disputed amounts above standard agent authority, chargeback conflicts, or
+suspected fraud route to the billing supervisor via the escalation matrix.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/billing_disputes.md'],True,True,0.20648967551622416,0.15015015015015015,0.10029498525073745,0.08408408408408408,0.0007868274211761859,0.0014297605029839544,True,True
+assistance to submit a different shipping address,set_up_shipping_address,SHIPPING,"I'm sorry, but as an AI language model, I am not able to directly access or modify your account information. However, if you need assistance with submitting a different shipping address, you can contact the customer service of the company that is processing your order and ask them for help in updating your shipping information. They should be able to guide you through the process. Please note that some companies may have specific requirements or restrictions on changing shipping addresses, so it's important to check their policies before attempting to update your information.","Certainly! Here’s how you might assist someone who needs to change their shipping address:
+
+### Step-by-Step Guide
+
+#### 1. Confirm Current Shipping Address
+First, ensure that the current shipping address provided matches the one associated with the order. You can do this by checking the order details or asking the customer if they are sure of the address.
+
+#### 2. Contact the Carrier
+Next, reach out to the carrier responsible for delivering the package. This could be through the carrier's website (like FedEx, UPS, or USPS) or by calling them directly.
+
+#### 3. Update","# Order Tracking
+
+## Scope
+Helps customers locate an order and interpret its status. Orders that have
+clearly exceeded their delivery window follow the shipping delays procedure.
+
+## Order States
+- **Processing:** payment confirmed, not yet packed.
+- **Preparing to ship:** packed, awaiting carrier pickup.
+- **In transit:** carrier has the parcel; tracking events update as it moves.
+- **Out for delivery:** on the vehicle for delivery that day.
+- **Delivered:** carrier marked the parcel delivered.
+- **Exception:** address issue, failed delivery, or held parcel needing
+  action.
+
+## Finding The Order
+Locate the order by its identifier and the registered email. Provide the
+tracking number and carrier link. Tracking can take up to 24 hours to show
+the first scan after a label is created, so a label with no movement on day
+one is expected, not lost.
+
+## ""Delivered But Not Received""
+1. Confirm the shipping address on the order.
+2. Ask the customer to check with neighbors, household members, and safe
+   drop-off spots, and to allow 24 hours, as carriers sometimes scan early.
+3. If still missing, open a carrier investigation and offer a replacement or
+   refund per the shipping delays and refund procedures.
+
+## Exceptions
+For address errors caught before delivery, attempt an address correction with
+the carrier. For held parcels, relay the action the customer must take.
+
+## Communication
+Always leave the customer with the tracking reference, the current state in
+plain language, and a clear next step or follow-up time.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/order_tracking.md'],True,True,0.2674772036474164,0.31097560975609756,0.10942249240121582,0.1524390243902439,0.002126696381548348,0.002693958928785534,False,False
+can you help me leave an opinion foor a product?,review,FEEDBACK,"Sure, I'd be happy to help! Please provide the name of the product and any other relevant information so that I can assist you better.","I'm sorry, but I am unable to assist with that.","# Product Return
+
+## Scope
+Covers physically returning an item, whether for a refund, an exchange, or a
+warranty replacement. The monetary outcome is governed by the refund policy;
+this procedure covers the logistics of getting the item back.
+
+## Return Window
+Items may be returned within 30 days of delivery. They should be in resalable
+condition with original packaging where practical. Defective or
+incorrectly-shipped items can be returned at any reasonable time and never
+incur a restocking deduction.
+
+## Return Methods
+1. Issue a prepaid return label for defective or wrong-item cases at no cost
+   to the customer.
+2. For change-of-mind returns, the customer may be responsible for return
+   shipping unless a free-returns promotion applies.
+3. Provide a return reference and instructions for drop-off or pickup.
+
+## Exchanges
+For size, color, or model swaps, create the replacement order on a hold and
+release it once the carrier scans the returned item, or immediately for
+trusted accounts. Explain any price difference.
+
+## Inspection
+On receipt, the warehouse inspects the item and confirms condition before the
+refund or exchange is finalized, typically within 2 business days of delivery
+back to the facility.
+
+## Agent Steps
+1. Verify the order and reason for return.
+2. Select the correct return method and fee treatment.
+3. Send the label and clear packing instructions.
+4. Set expectations: inspection time plus refund timeline from the refund
+   policy.
+
+## Escalation
+Disputed condition assessments or high-value items follow the escalation
+matrix.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/product_return.md'],True,True,0.07462686567164178,0.015810276679841896,0.05223880597014925,0.007905138339920948,2.0804111501334297e-06,1.9080442241948055e-12,False,False
+need help downloading the invoices from {{Person Name}},get_invoice,INVOICE,"I'm sorry, but I don't have access to personal information or specific individuals' names. Can you please provide me with more details on how you would like to proceed? Are there any particular steps or actions that need to be taken in order to download the invoices for {{Person Name}}?","To assist you in downloading the invoices from {{Person Name}}, please follow these steps:
+
+1. Log into your account where the invoices are stored.
+2. Navigate to the invoice section of your account.
+3. Locate the specific invoice you need and click on it.
+4. A download button will appear at the bottom right corner of the page.
+5. Click on the download button to save the invoice file to your computer.
+
+If you encounter any issues during the process, feel free to reach out again. We're here to help!","# Order Tracking
+
+## Scope
+Helps customers locate an order and interpret its status. Orders that have
+clearly exceeded their delivery window follow the shipping delays procedure.
+
+## Order States
+- **Processing:** payment confirmed, not yet packed.
+- **Preparing to ship:** packed, awaiting carrier pickup.
+- **In transit:** carrier has the parcel; tracking events update as it moves.
+- **Out for delivery:** on the vehicle for delivery that day.
+- **Delivered:** carrier marked the parcel delivered.
+- **Exception:** address issue, failed delivery, or held parcel needing
+  action.
+
+## Finding The Order
+Locate the order by its identifier and the registered email. Provide the
+tracking number and carrier link. Tracking can take up to 24 hours to show
+the first scan after a label is created, so a label with no movement on day
+one is expected, not lost.
+
+## ""Delivered But Not Received""
+1. Confirm the shipping address on the order.
+2. Ask the customer to check with neighbors, household members, and safe
+   drop-off spots, and to allow 24 hours, as carriers sometimes scan early.
+3. If still missing, open a carrier investigation and offer a replacement or
+   refund per the shipping delays and refund procedures.
+
+## Exceptions
+For address errors caught before delivery, attempt an address correction with
+the carrier. For held parcels, relay the action the customer must take.
+
+## Communication
+Always leave the customer with the tracking reference, the current state in
+plain language, and a clear next step or follow-up time.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/order_tracking.md'],True,True,0.13986013986013987,0.19692307692307692,0.06993006993006994,0.09846153846153846,0.00014360092406455745,0.0016805447884561022,False,True
+i have got to see the status of my newsletter subvscription,newsletter_subscription,SUBSCRIPTION,"I'm sorry, but as an AI language model, I don't have access to your personal information or subscription details. However, you can usually check the status of your newsletter subscription by logging into your account and going to the ""Subscriptions"" or ""Newsletters"" section. If you're not sure how to do this, please let me know and I'll be happy to assist you further.","To check the status of your newsletter subscription, please visit our website at [insert website URL here] and navigate to the ""My Account"" section. From there, you should be able to find an option for managing your newsletters. If you encounter any difficulties, feel free to contact us via live chat or email, and we will assist you promptly.","# Working Hours
+
+## Support Availability
+Live chat and phone support operate Monday to Friday, 08:00–20:00, and
+weekends 10:00–18:00, in the customer's local business region. Email and
+ticket support are accepted 24/7 and answered during staffed hours.
+
+## Response Targets
+- Live chat: under 2 minutes to first response during staffed hours.
+- Phone: under 5 minutes average wait during staffed hours.
+- Email or ticket: first reply within one business day; complex cases within
+  three business days with interim updates.
+
+## After-Hours Handling
+Outside staffed hours, customers can self-serve through the help center,
+order tracking, and the password reset flow. Critical issues — confirmed
+fraud, account takeover, or a major outage — are monitored continuously and
+actioned by the on-call queue regardless of the clock.
+
+## Holidays And Peak Periods
+On public holidays, support runs reduced weekend hours. During peak sale
+periods, response targets may extend; set expectations honestly rather than
+quoting standard times the team cannot meet.
+
+## Time Zones
+Always confirm the customer's time zone before promising a callback or
+follow-up window, and express commitments in the customer's local time to
+avoid missed connections.
+
+## Agent Guidance
+If a customer is contacting outside staffed hours with a non-critical issue,
+acknowledge receipt, set a realistic next-reply time, and point them to
+relevant self-service procedures. Do not promise immediate human follow-up
+that the current staffing cannot deliver.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/working_hours.md'],True,True,0.11295681063122924,0.10921501706484642,0.07308970099667775,0.068259385665529,0.0004214914174332084,0.0003211932360582947,False,False
+have a problem with creating my platinum account,create_account,ACCOUNT,"I'm sorry to hear that you're having trouble creating your Platinum account. Can you please provide more information about the issue? Are you receiving any error messages or prompts when trying to create your account? What kind of account do you want to create (e.g., financial, gaming, etc.)?","To resolve your issue with creating your Platinum account, please follow these steps:
+
+1. **Capture Symptoms**: Describe in detail what you are experiencing, including if it's happening consistently or intermittently, and how long ago it began.
+
+2. **Environment Details**:
+   - **App/Browser Version**: What version of our application or browser are you using?
+   - **Operating System**: Windows, macOS, Linux, etc.
+   - **Device**: iPhone, Android, desktop, etc.
+
+3. **First-Step Recovery Sequence**:
+   - Check if updating to the latest version resolves the","# Technical Troubleshooting
+
+## Scope
+Covers product and platform technical issues: app crashes, login failures
+caused by the client, sync errors, broken features, errors on checkout, and
+performance problems. Account access policy questions follow account recovery.
+
+## First-Line Steps
+1. Capture the exact symptom, when it started, and whether it is reproducible.
+2. Record environment: app or browser version, operating system, and device.
+3. Try the standard recovery sequence: update to the latest version, restart
+   the app, clear cache, and retry on another network or device.
+4. Confirm whether the issue is account-specific or affects all users (check
+   the status dashboard for a known incident).
+
+## Crashes And Errors
+For repeatable crashes, collect the action that triggers it and any error
+code or screenshot. For checkout or payment errors, do not retry charges
+repeatedly — confirm whether any charge actually posted before advising a
+second attempt.
+
+## Data And Sync
+If data is missing or not syncing, avoid destructive steps (reinstall,
+account reset) until a backup or server-side copy is confirmed, to prevent
+permanent loss.
+
+## Escalation To Engineering
+Escalate when: the issue is reproducible after first-line steps, multiple
+customers report the same symptom, data loss is involved, or a security flaw
+is suspected. Provide the reproduction steps, environment, and timestamps so
+engineering can act without re-contacting the customer.
+
+## Communication
+Give one clear instruction at a time, set expectations for investigation
+time, and never blame the customer. Follow the escalation matrix for severity
+and routing.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/technical_troubleshooting.md'],True,True,0.11564625850340136,0.2118380062305296,0.05442176870748299,0.16822429906542055,0.00019552752453904545,0.002269765942665157,False,False
+what do I need to do to see bill #37777?,check_invoice,INVOICE,"To see Bill #37777, you will need to follow these steps:
+
+1. **Access the Database**: First, you should have access to the database or system where Bill #37777 is stored.
+
+2. **Locate the Record**: Once you have access, locate the record that contains information about Bill #37777. This could be in a file, database table, or any other structured data storage format.
+
+3. **Review the Information**: Review the details of Bill #37777. This typically includes its name, description,","To view Bill #37777, you would typically need access to your billing system or account portal where such information is stored. Here are some steps you might consider:
+
+1. Log into your account: Go to the website or app associated with your service provider (e.g., bank, utility company).
+2. Navigate to the Billing section: Look for options like ""My Account,"" ""Billing Information,"" or similar terms.
+3. Search for Bill #37777: Use the search function within your account to find the specific bill record.
+4. View details: Once found","# Order Tracking
+
+## Scope
+Helps customers locate an order and interpret its status. Orders that have
+clearly exceeded their delivery window follow the shipping delays procedure.
+
+## Order States
+- **Processing:** payment confirmed, not yet packed.
+- **Preparing to ship:** packed, awaiting carrier pickup.
+- **In transit:** carrier has the parcel; tracking events update as it moves.
+- **Out for delivery:** on the vehicle for delivery that day.
+- **Delivered:** carrier marked the parcel delivered.
+- **Exception:** address issue, failed delivery, or held parcel needing
+  action.
+
+## Finding The Order
+Locate the order by its identifier and the registered email. Provide the
+tracking number and carrier link. Tracking can take up to 24 hours to show
+the first scan after a label is created, so a label with no movement on day
+one is expected, not lost.
+
+## ""Delivered But Not Received""
+1. Confirm the shipping address on the order.
+2. Ask the customer to check with neighbors, household members, and safe
+   drop-off spots, and to allow 24 hours, as carriers sometimes scan early.
+3. If still missing, open a carrier investigation and offer a replacement or
+   refund per the shipping delays and refund procedures.
+
+## Exceptions
+For address errors caught before delivery, attempt an address correction with
+the carrier. For held parcels, relay the action the customer must take.
+
+## Communication
+Always leave the customer with the tracking reference, the current state in
+plain language, and a clear next step or follow-up time.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/order_tracking.md'],True,True,0.16666666666666666,0.14241486068111456,0.07692307692307693,0.0804953560371517,0.0005849303504198996,0.0007112421134847852,True,True
+updating information on {{Account Category}} account,edit_account,ACCOUNT,"I'm sorry, but I need more information to help you with your request. Could you please provide me with the following details:
+
+1. What is the name of the account category?
+2. What specific information would you like updated?
+
+Once I have this information, I'll be able to assist you in updating the relevant information on your account. Please let me know if you have any questions or concerns about providing this additional information.","When updating information on an Account Category account, please ensure you are following these guidelines:
+
+1. **Capture the Exact Symptom**: Clearly describe what happened, including if it was a crash, error message, or other issue.
+   
+2. **Record Environment Details**:
+   - **App/Browser Version**: Specify the version of your application or web browser being used.
+   - **Operating System**: Mention the OS you're running on.
+   - **Device**: Describe the type of device you're using (e.g., iPhone 11 Pro Max, Windows 10 PC).
+
+3.","# Technical Troubleshooting
+
+## Scope
+Covers product and platform technical issues: app crashes, login failures
+caused by the client, sync errors, broken features, errors on checkout, and
+performance problems. Account access policy questions follow account recovery.
+
+## First-Line Steps
+1. Capture the exact symptom, when it started, and whether it is reproducible.
+2. Record environment: app or browser version, operating system, and device.
+3. Try the standard recovery sequence: update to the latest version, restart
+   the app, clear cache, and retry on another network or device.
+4. Confirm whether the issue is account-specific or affects all users (check
+   the status dashboard for a known incident).
+
+## Crashes And Errors
+For repeatable crashes, collect the action that triggers it and any error
+code or screenshot. For checkout or payment errors, do not retry charges
+repeatedly — confirm whether any charge actually posted before advising a
+second attempt.
+
+## Data And Sync
+If data is missing or not syncing, avoid destructive steps (reinstall,
+account reset) until a backup or server-side copy is confirmed, to prevent
+permanent loss.
+
+## Escalation To Engineering
+Escalate when: the issue is reproducible after first-line steps, multiple
+customers report the same symptom, data loss is involved, or a security flaw
+is suspected. Provide the reproduction steps, environment, and timestamps so
+engineering can act without re-contacting the customer.
+
+## Communication
+Give one clear instruction at a time, set expectations for investigation
+time, and never blame the customer. Follow the escalation matrix for severity
+and routing.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/technical_troubleshooting.md'],True,True,0.12539184952978055,0.2222222222222222,0.08150470219435736,0.13580246913580246,0.00046430613746898574,0.0005598042139058226,False,True
+need help to shop several of ur item,place_order,ORDER,"I'm sorry, but as an AI language model, I don't have the ability to sell or purchase items. However, if you need assistance with finding products that meet your needs, I can try my best to provide information and recommendations based on the data available in my training. Please let me know how I can assist you further.","I'm sorry, but I don't see any specific product names mentioned in your message. Could you please provide more details so I can assist you better?","# Product Return
+
+## Scope
+Covers physically returning an item, whether for a refund, an exchange, or a
+warranty replacement. The monetary outcome is governed by the refund policy;
+this procedure covers the logistics of getting the item back.
+
+## Return Window
+Items may be returned within 30 days of delivery. They should be in resalable
+condition with original packaging where practical. Defective or
+incorrectly-shipped items can be returned at any reasonable time and never
+incur a restocking deduction.
+
+## Return Methods
+1. Issue a prepaid return label for defective or wrong-item cases at no cost
+   to the customer.
+2. For change-of-mind returns, the customer may be responsible for return
+   shipping unless a free-returns promotion applies.
+3. Provide a return reference and instructions for drop-off or pickup.
+
+## Exchanges
+For size, color, or model swaps, create the replacement order on a hold and
+release it once the carrier scans the returned item, or immediately for
+trusted accounts. Explain any price difference.
+
+## Inspection
+On receipt, the warehouse inspects the item and confirms condition before the
+refund or exchange is finalized, typically within 2 business days of delivery
+back to the facility.
+
+## Agent Steps
+1. Verify the order and reason for return.
+2. Select the correct return method and fee treatment.
+3. Send the label and clear packing instructions.
+4. Set expectations: inspection time plus refund timeline from the refund
+   policy.
+
+## Escalation
+Disputed condition assessments or high-value items follow the escalation
+matrix.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/product_return.md'],True,True,0.09933774834437085,0.037037037037037035,0.06622516556291391,0.022222222222222223,0.0002361212856875029,2.26923066951167e-06,False,False
+can you help me obtaining refunds?,get_refund,REFUND,"I'm sorry, but as an AI language model, I am not able to assist with refund requests or provide personalized assistance. However, if you have any questions about the process of returning or exchanging items, please let me know and I will do my best to answer them to the best of my ability.","I'm here to help! Please provide more details about your situation, such as what product(s) you're trying to return, why you're requesting a refund, and any specific questions you have. I'll do my best to assist you with your refund process.","# Refund Policy
+
+## Eligibility
+Customers may request a refund within 30 days of the original purchase or
+delivery date, whichever is later. To be eligible, the item must be unused or
+defective, and the request must reference a valid order identifier. Digital
+goods and subscription fees already consumed are non-refundable except where
+required by local consumer law.
+
+## Refund Methods
+Approved refunds are issued to the original payment method. If the original
+card or wallet is no longer active, store credit of equal value is offered as
+an alternative. Cash refunds are not provided for online orders.
+
+## Processing Time
+Once a refund is approved, the amount is released within 5–7 business days.
+Bank or card-network posting can add a further 3–5 business days, so advise
+customers that the full cycle may take up to 12 business days. Duplicate or
+accidental charges are prioritized and typically reversed within 3 business
+days.
+
+## Partial Refunds
+Partial refunds apply when only some items in an order are returned, when a
+promotional discount must be recalculated, or when a restocking deduction
+applies to opened non-defective goods. Defective items are always refunded in
+full, including original shipping.
+
+## Agent Steps
+1. Verify the order identifier and purchase date.
+2. Confirm the item condition and refund reason.
+3. Check for prior refunds on the same order to avoid double processing.
+4. Submit the refund and share the expected timeline above.
+5. Log the reason code for reporting.
+
+## Escalation
+If the customer disputes a denied refund, or the amount exceeds standard
+agent authority, route the case to a supervisor using the escalation matrix.
+Never promise an exact posting date controlled by the customer's bank.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/refund_policy.md'],True,True,0.11976047904191617,0.08,0.07784431137724551,0.05538461538461538,0.00021092394662601926,2.227052375241801e-05,False,False
+help me checking what shipment methods I have,delivery_options,DELIVERY,"To help you check your available shipping options, please provide the following information:
+
+1. Your location (country and city).
+2. The destination country.
+3. Any specific requirements or preferences for your order (e.g., delivery time, preferred carrier, etc.).
+
+With this information, I can assist you in finding the best shipping method that meets your needs.","To check your shipment method, you should:
+
+1. Log into your account where you placed the order.
+2. Look for a section labeled ""My Orders"" or ""Order History.""
+3. Click on the specific order you're interested in.
+4. Find the ""Shipment Method"" option under the order details.
+5. This will provide information about how your item was shipped (e.g., ground, air, express).
+
+If you don't see these options, please let me know if there are any other steps you need help with.","# Order Tracking
+
+## Scope
+Helps customers locate an order and interpret its status. Orders that have
+clearly exceeded their delivery window follow the shipping delays procedure.
+
+## Order States
+- **Processing:** payment confirmed, not yet packed.
+- **Preparing to ship:** packed, awaiting carrier pickup.
+- **In transit:** carrier has the parcel; tracking events update as it moves.
+- **Out for delivery:** on the vehicle for delivery that day.
+- **Delivered:** carrier marked the parcel delivered.
+- **Exception:** address issue, failed delivery, or held parcel needing
+  action.
+
+## Finding The Order
+Locate the order by its identifier and the registered email. Provide the
+tracking number and carrier link. Tracking can take up to 24 hours to show
+the first scan after a label is created, so a label with no movement on day
+one is expected, not lost.
+
+## ""Delivered But Not Received""
+1. Confirm the shipping address on the order.
+2. Ask the customer to check with neighbors, household members, and safe
+   drop-off spots, and to allow 24 hours, as carriers sometimes scan early.
+3. If still missing, open a carrier investigation and offer a replacement or
+   refund per the shipping delays and refund procedures.
+
+## Exceptions
+For address errors caught before delivery, attempt an address correction with
+the carrier. For held parcels, relay the action the customer must take.
+
+## Communication
+Always leave the customer with the tracking reference, the current state in
+plain language, and a clear next step or follow-up time.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/order_tracking.md'],True,True,0.18620689655172415,0.1755485893416928,0.09655172413793103,0.0877742946708464,0.00021333557676254976,0.0027070627100683592,False,True
+i call to check when my parcel is gonna arive,delivery_period,DELIVERY,"I'm sorry, but as an AI language model, I don't have access to real-time information about your specific parcel delivery. However, you can usually find the estimated arrival date and time on the website or app of the shipping company that you're using for your parcel delivery. You may also be able to contact them directly by phone or email if you need more detailed information. Please let me know if you have any other questions!","Hello! I'm here to help you track your package. Here are the details:
+
+**Order Identifier:** [Your Order ID]
+**Registered Email:** [Your Registered Email Address]
+
+**Tracking Number:** [Your Tracking Number]  
+**Carrier Link:** <https://www.example.com/tracking> (Replace example with actual carrier website)
+
+The tracking information will be updated daily until your package reaches your destination. Please note that it may take up to 24 hours for the tracking system to process the first scan after a label is created.
+
+If your package hasn't arrived within 24 hours of","# Order Tracking
+
+## Scope
+Helps customers locate an order and interpret its status. Orders that have
+clearly exceeded their delivery window follow the shipping delays procedure.
+
+## Order States
+- **Processing:** payment confirmed, not yet packed.
+- **Preparing to ship:** packed, awaiting carrier pickup.
+- **In transit:** carrier has the parcel; tracking events update as it moves.
+- **Out for delivery:** on the vehicle for delivery that day.
+- **Delivered:** carrier marked the parcel delivered.
+- **Exception:** address issue, failed delivery, or held parcel needing
+  action.
+
+## Finding The Order
+Locate the order by its identifier and the registered email. Provide the
+tracking number and carrier link. Tracking can take up to 24 hours to show
+the first scan after a label is created, so a label with no movement on day
+one is expected, not lost.
+
+## ""Delivered But Not Received""
+1. Confirm the shipping address on the order.
+2. Ask the customer to check with neighbors, household members, and safe
+   drop-off spots, and to allow 24 hours, as carriers sometimes scan early.
+3. If still missing, open a carrier investigation and offer a replacement or
+   refund per the shipping delays and refund procedures.
+
+## Exceptions
+For address errors caught before delivery, attempt an address correction with
+the carrier. For held parcels, relay the action the customer must take.
+
+## Communication
+Always leave the customer with the tracking reference, the current state in
+plain language, and a clear next step or follow-up time.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/order_tracking.md'],True,True,0.17834394904458598,0.2716049382716049,0.1019108280254777,0.17283950617283952,0.0011405248655710007,0.019662383800027317,False,False
+I want to check when my item is going to arrive,delivery_period,DELIVERY,"I'm sorry, but as an AI language model, I don't have access to your order information or the specific shipping company you're using for delivery. However, most online retailers and shipping companies provide tracking information on their website that allows customers to track the progress of their orders. You can usually find this information in the ""Order Status"" section of your account page or by logging into your account and checking the ""My Orders"" or ""Track My Order"" section. If you need help with tracking your order, please let me know and I'll do my best to assist you.","To check when your item will arrive, please provide the following information:
+
+1. Your order identifier (if you have one).
+2. The email associated with your account.
+3. The tracking number provided by the carrier.
+
+The tracking number should be available from the carrier's website or app. It typically starts with something like ""TMS"" followed by numbers and letters. 
+
+Once you have these details, I can help you track the progress of your shipment. Please note that it may take up to 24 hours for the tracking information to become active after the label is generated.","# Order Tracking
+
+## Scope
+Helps customers locate an order and interpret its status. Orders that have
+clearly exceeded their delivery window follow the shipping delays procedure.
+
+## Order States
+- **Processing:** payment confirmed, not yet packed.
+- **Preparing to ship:** packed, awaiting carrier pickup.
+- **In transit:** carrier has the parcel; tracking events update as it moves.
+- **Out for delivery:** on the vehicle for delivery that day.
+- **Delivered:** carrier marked the parcel delivered.
+- **Exception:** address issue, failed delivery, or held parcel needing
+  action.
+
+## Finding The Order
+Locate the order by its identifier and the registered email. Provide the
+tracking number and carrier link. Tracking can take up to 24 hours to show
+the first scan after a label is created, so a label with no movement on day
+one is expected, not lost.
+
+## ""Delivered But Not Received""
+1. Confirm the shipping address on the order.
+2. Ask the customer to check with neighbors, household members, and safe
+   drop-off spots, and to allow 24 hours, as carriers sometimes scan early.
+3. If still missing, open a carrier investigation and offer a replacement or
+   refund per the shipping delays and refund procedures.
+
+## Exceptions
+For address errors caught before delivery, attempt an address correction with
+the carrier. For held parcels, relay the action the customer must take.
+
+## Communication
+Always leave the customer with the tracking reference, the current state in
+plain language, and a clear next step or follow-up time.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/order_tracking.md'],True,True,0.28486646884273004,0.29607250755287007,0.12462908011869438,0.13293051359516617,0.0009848944124051353,0.014551176317510984,False,False
+problem with {{Account Type}} account removals,delete_account,ACCOUNT,I'm sorry to hear that you're experiencing issues with removing an Account Type. Can you please provide more details about the problem? What is the specific issue you're facing and when did it start occurring?,"### Problem Description
+I am experiencing difficulties in removing accounts from my {{Account Type}} account. The process seems to be stuck or incomplete, even though I have followed the standard removal procedure correctly.
+
+### Reproduction Steps
+1. Log into my {{Account Type}} account.
+2. Go to the ""Settings"" section.
+3. Click on ""Remove Account.""
+4. Wait for the confirmation screen but no progress is made.
+
+### Environment Details
+- **App Version**: 0.9.5
+- **Browser/OS**: Chrome v86 on Windows 10 Pro
+-","# Technical Troubleshooting
+
+## Scope
+Covers product and platform technical issues: app crashes, login failures
+caused by the client, sync errors, broken features, errors on checkout, and
+performance problems. Account access policy questions follow account recovery.
+
+## First-Line Steps
+1. Capture the exact symptom, when it started, and whether it is reproducible.
+2. Record environment: app or browser version, operating system, and device.
+3. Try the standard recovery sequence: update to the latest version, restart
+   the app, clear cache, and retry on another network or device.
+4. Confirm whether the issue is account-specific or affects all users (check
+   the status dashboard for a known incident).
+
+## Crashes And Errors
+For repeatable crashes, collect the action that triggers it and any error
+code or screenshot. For checkout or payment errors, do not retry charges
+repeatedly — confirm whether any charge actually posted before advising a
+second attempt.
+
+## Data And Sync
+If data is missing or not syncing, avoid destructive steps (reinstall,
+account reset) until a backup or server-side copy is confirmed, to prevent
+permanent loss.
+
+## Escalation To Engineering
+Escalate when: the issue is reproducible after first-line steps, multiple
+customers report the same symptom, data loss is involved, or a security flaw
+is suspected. Provide the reproduction steps, environment, and timestamps so
+engineering can act without re-contacting the customer.
+
+## Communication
+Give one clear instruction at a time, set expectations for investigation
+time, and never blame the customer. Follow the escalation matrix for severity
+and routing.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/technical_troubleshooting.md'],True,True,0.12099644128113882,0.18691588785046728,0.06405693950177935,0.09968847352024923,2.2752125515896154e-05,0.001365564410949302,False,True
+can you help me see the early exit penalties?,check_cancellation_fee,CANCEL,"I'm sorry, but I am not sure what you mean by ""early exit penalties"". Can you please provide more information or context so that I can better understand your question and assist you in the best way possible?","I'm sorry, but I don't have any information on ""early exit penalties"" in your context. Could you please provide more details about what you're referring to?","# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/escalation_matrix.md'],True,True,0.05490196078431372,0.008163265306122448,0.0392156862745098,0.008163265306122448,4.561842858709549e-05,0.0,False,False
+i dont know how to cancel purchase {{Order Number}},cancel_order,ORDER,"I'm sorry, but I am not sure what you mean by ""cancel purchase"". Could you please provide more information or context? It seems like there might be some confusion with the order number. If you're trying to cancel an order, it's important to follow the steps provided in your store's help center or contact their customer service for assistance. They can guide you through the process of cancelling your order and refunding any applicable fees. Please let me know if you have any other questions or concerns.","To cancel your purchase with Order Number {{Order Number}}, please follow these steps:
+
+1. Go to the [Customer Support Portal](https://support.example.com/orders/{{Order Number}}).
+2. Click on ""Manage Orders"" or ""My Account"".
+3. Locate the order you wish to cancel.
+4. Click on the ""Cancel"" button or select the appropriate option to cancel the order.
+5. Follow any additional instructions provided during the process.
+
+If you encounter any issues or need further assistance, please contact our support team directly through the portal.","# Subscription Cancellation
+
+## Scope
+Covers customers who want to cancel a recurring subscription, pause it, or
+stop auto-renewal. Refunds for already-billed periods follow the refund
+policy.
+
+## Cancellation Options
+- **Cancel at period end (default):** access continues until the paid period
+  expires; no further charges occur.
+- **Immediate cancellation:** access ends now; eligible unused time may be
+  refunded only where the plan terms or local law require it.
+- **Pause:** billing suspends for a chosen interval and resumes automatically
+  unless cancelled.
+
+## Auto-Renewal
+Auto-renewal is on by default. Disabling it keeps the subscription active
+through the current period and prevents the next charge. Confirm to the
+customer the exact date the final access ends.
+
+## Retention
+Offering a pause or a downgrade is acceptable when the customer's concern is
+price or temporary non-use. Do not apply pressure, and always honor a clear
+cancellation request even if a retention offer was declined.
+
+## Agent Steps
+1. Verify identity and locate the active subscription.
+2. Confirm which option the customer wants and the effective date.
+3. Process the change and disable auto-renewal if requested.
+4. Send written confirmation including the last day of access and whether any
+   refund applies.
+5. Log the cancellation reason.
+
+## Communication
+Acknowledge the request promptly, avoid dark patterns, and never silently
+keep a subscription active after a cancellation request. Escalate billing
+conflicts arising from cancellation via the escalation matrix.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/subscription_cancellation.md'],True,True,0.1869158878504673,0.2031746031746032,0.09968847352024922,0.10793650793650794,0.0019221744782222353,0.0016922995987142103,False,False
+where to file a customer reclamation against your company ?,complaint,FEEDBACK,"If you have a complaint or issue with a product or service from our company, we encourage you to contact us directly through the following channels:
+
+1. **Customer Service Hotline**: You can reach out to our customer service team by calling our toll-free number.
+2. **Email Support**: Send an email to [support@companyname.com](mailto:support@companyname.com).
+3. **Social Media**: Follow our social media accounts and send direct messages for immediate assistance.
+
+For more complex issues that require detailed documentation or legal action, consider filing a formal claim as follows:
+
+1. **Contact","To file a customer reclamation against our company, please follow these steps:
+
+1. **Verify Identity**: Ensure you have verified the customer's identity according to our account recovery standards.
+2. **Explain the Charge**: Clearly communicate the nature of the charge (e.g., incorrect amount, duplicate charge) to understand the context better.
+3. **Provide Reference Number**: Offer a reference number if available, which helps in tracking the case.
+4. **Expected Timeline**: Inform about the expected resolution time frame, such as ""within 7 business days.""
+5. **Log Reason**: Record the reason","# Billing Disputes
+
+## Scope
+Use this when a customer questions a charge: an amount they do not recognize,
+a charge larger than expected, a duplicate charge, or a charge after they
+believed a service had ended. Refund eligibility itself is governed by the
+refund policy; this procedure focuses on investigating the charge.
+
+## Triage
+1. Identify the exact charge: date, amount, and descriptor.
+2. Match it to an order, subscription renewal, tax/shipping component, or
+   pre-authorization hold.
+3. Distinguish a true duplicate from a pending authorization that will drop
+   off automatically within 3–5 business days.
+
+## Common Causes
+- **Pre-authorization holds:** temporary and release on their own; explain
+  rather than refund.
+- **Proration:** plan changes mid-cycle create a partial line item.
+- **Tax or shipping:** shown separately from the item subtotal.
+- **Genuine duplicate or system error:** reverse promptly and prioritize.
+
+## Resolution
+Confirmed billing errors and duplicates are corrected and refunded to the
+original payment method within 3–5 business days. If the customer initiated a
+chargeback with their bank, do not also issue a manual refund — coordinate
+through the payments team to avoid a double credit.
+
+## Agent Steps
+1. Verify identity per account recovery standards before discussing charges.
+2. Explain the charge clearly or open a correction.
+3. Provide a reference number and the expected resolution timeline.
+4. Log the dispute reason for financial reporting.
+
+## Escalation
+Disputed amounts above standard agent authority, chargeback conflicts, or
+suspected fraud route to the billing supervisor via the escalation matrix.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/billing_disputes.md'],True,True,0.17751479289940827,0.27627627627627627,0.08284023668639053,0.15615615615615613,0.0012948927368515598,0.0045344473356131705,False,True
+show cancellation charges,check_cancellation_fee,CANCEL,"I'm sorry, but as an AI language model, I don't have access to real-time information about specific companies or their policies regarding cancellation fees. However, in general, many companies do charge cancellation fees for services such as travel bookings, gym memberships, and other subscription-based products. These fees can vary depending on the company and the terms of the service agreement. It's best to check with the specific company you're interested in for more information on any cancellation fees they may have.","The process of cancelling a subscription involves several steps that can incur certain charges depending on the specific circumstances. Here are some common types of charges that might be involved:
+
+### 1. **Refund Charges**
+If the subscription has been paused or canceled before its expiration date, you will need to issue refunds. The amount of these refunds depends on the subscription plan, the number of days remaining in the subscription, and the refund policy set by your company.
+
+### 2. **Subscription Fees**
+When a subscription is cancelled, there may be fees associated with terminating the service. These fees could include termination costs","# Subscription Cancellation
+
+## Scope
+Covers customers who want to cancel a recurring subscription, pause it, or
+stop auto-renewal. Refunds for already-billed periods follow the refund
+policy.
+
+## Cancellation Options
+- **Cancel at period end (default):** access continues until the paid period
+  expires; no further charges occur.
+- **Immediate cancellation:** access ends now; eligible unused time may be
+  refunded only where the plan terms or local law require it.
+- **Pause:** billing suspends for a chosen interval and resumes automatically
+  unless cancelled.
+
+## Auto-Renewal
+Auto-renewal is on by default. Disabling it keeps the subscription active
+through the current period and prevents the next charge. Confirm to the
+customer the exact date the final access ends.
+
+## Retention
+Offering a pause or a downgrade is acceptable when the customer's concern is
+price or temporary non-use. Do not apply pressure, and always honor a clear
+cancellation request even if a retention offer was declined.
+
+## Agent Steps
+1. Verify identity and locate the active subscription.
+2. Confirm which option the customer wants and the effective date.
+3. Process the change and disable auto-renewal if requested.
+4. Send written confirmation including the last day of access and whether any
+   refund applies.
+5. Log the cancellation reason.
+
+## Communication
+Acknowledge the request promptly, avoid dark patterns, and never silently
+keep a subscription active after a cancellation request. Escalate billing
+conflicts arising from cancellation via the escalation matrix.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/subscription_cancellation.md'],True,True,0.17034700315457416,0.28484848484848485,0.10725552050473187,0.1393939393939394,0.0012881337608368116,0.0029128488826683533,False,False
+help checking the withdrawal penalties,check_cancellation_fee,CANCEL,"I'm sorry, but as an AI language model, I am not able to check for withdrawal penalties on your behalf. Withdrawal penalties can vary depending on the bank or financial institution you're using and the specific account or product you're referring to. It's best to contact the bank or financial institution directly to inquire about any potential penalties associated with withdrawals. They will be able to provide you with more accurate information based on your specific situation.","To check withdrawal penalties, follow these steps:
+
+1. Log in to your online banking or financial institution's website.
+2. Navigate to the ""Transactions"" or ""Account History"" section.
+3. Look for an option labeled ""Withdrawals,"" ""Debit Transactions,"" or something similar.
+4. Check the details of each withdrawal transaction to see if there are any fees associated with them.
+5. Note down the amount of the fee(s) charged by the bank or financial institution.
+6. Compare the total amount of the withdrawal minus the fee(s) against the maximum allowed limit set by your bank","# Account Recovery
+
+## When To Use
+Use this procedure when a customer cannot access their account due to a
+lockout, a lost email address, suspected unauthorized access, or a disabled
+account — anything beyond a simple forgotten password (see the password reset
+procedure for that case).
+
+## Identity Verification
+Before any recovery action, verify identity with at least two of: the
+registered email, the last order identifier, the billing postal code, or the
+last four digits of the payment method on file. Never read back full payment
+details or one-time codes to the customer.
+
+## Lockout After Failed Attempts
+Accounts lock for 30 minutes after five failed sign-in attempts. If the
+customer did not make those attempts, treat it as a possible compromise:
+unlock only after identity verification, force a password reset, and
+recommend enabling two-factor authentication.
+
+## Lost Or Changed Email
+If the customer no longer controls the registered email, collect proof of
+identity, update the address through the verified-change workflow, and send a
+confirmation to both the old and new addresses where possible.
+
+## Suspected Compromise
+1. Verify identity.
+2. Lock active sessions and revoke long-lived tokens.
+3. Force a password reset and prompt two-factor enrollment.
+4. Review recent orders and address changes for fraud.
+5. Escalate confirmed account takeover to the security queue.
+
+## Communication
+Reassure the customer, explain each protective step, and confirm the account
+is secured before closing. Document the recovery reason for audit.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/account_recovery.md'],True,True,0.13166144200626959,0.21021021021021022,0.06896551724137931,0.1081081081081081,0.0005842088674263901,0.001913303773373982,False,True
+what do I need to do to check the shipment options?,delivery_options,DELIVERY,"To check your shipment options, you can follow these steps:
+
+1. Log in to your account on the website or app where you made the purchase.
+2. Look for an ""Order History"" or ""My Orders"" section within your account dashboard.
+3. Click on that section to view all of your past orders.
+4. In the order history page, look for an option called ""View Shipment Details"" or something similar.
+5. If this option is not available, you may need to contact customer service through email or phone to inquire about your shipping options.
+
+If you're still having trouble","To check your shipment options, you should log into your account where you placed the order. Navigate through the section related to orders or shipments. Here, you will find all the details about your order including the status of each item, any changes made to the order, and the option to track your package. You can also choose from different shipping methods available at the time of purchase. Make sure to click on the 'View Details' or 'Track My Package' button to get more information.","# Order Tracking
+
+## Scope
+Helps customers locate an order and interpret its status. Orders that have
+clearly exceeded their delivery window follow the shipping delays procedure.
+
+## Order States
+- **Processing:** payment confirmed, not yet packed.
+- **Preparing to ship:** packed, awaiting carrier pickup.
+- **In transit:** carrier has the parcel; tracking events update as it moves.
+- **Out for delivery:** on the vehicle for delivery that day.
+- **Delivered:** carrier marked the parcel delivered.
+- **Exception:** address issue, failed delivery, or held parcel needing
+  action.
+
+## Finding The Order
+Locate the order by its identifier and the registered email. Provide the
+tracking number and carrier link. Tracking can take up to 24 hours to show
+the first scan after a label is created, so a label with no movement on day
+one is expected, not lost.
+
+## ""Delivered But Not Received""
+1. Confirm the shipping address on the order.
+2. Ask the customer to check with neighbors, household members, and safe
+   drop-off spots, and to allow 24 hours, as carriers sometimes scan early.
+3. If still missing, open a carrier investigation and offer a replacement or
+   refund per the shipping delays and refund procedures.
+
+## Exceptions
+For address errors caught before delivery, attempt an address correction with
+the carrier. For held parcels, relay the action the customer must take.
+
+## Communication
+Always leave the customer with the tracking reference, the current state in
+plain language, and a clear next step or follow-up time.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/order_tracking.md'],True,True,0.24024024024024024,0.18181818181818182,0.0960960960960961,0.11285266457680253,0.0020519087216363916,0.0016433987390224232,True,False
+I want to make a consumer claim,complaint,FEEDBACK,"If you have a complaint or issue with a product or service, it is important to follow the appropriate channels for making a consumer claim. Here are some general steps that may help:
+
+1. Read your contract: If you have a written agreement with the company, read it carefully and check if there are any clauses related to claims.
+
+2. Contact the company: Reach out to the company through their official contact information such as email, phone number, or website. Explain your situation and ask them to resolve the issue.
+
+3. File a complaint: If the company does not respond or cannot resolve the issue","If you wish to make a consumer claim, please follow these steps:
+
+1. **Identify the Charge**: Clearly state the date, amount, and description of the charge in question.
+   
+2. **Match to Order/Subscription Renewal/Tax/Shipping Component**: Determine if the charge relates to an existing order, subscription renewal, tax, shipping fee, or another component.
+
+3. **Determine Nature of Claim**:
+   - **True Duplicate**: The charge was already made but should not have been.
+   - **Pending Authorization Hold**: This charge is part of a pre-authorization process","# Billing Disputes
+
+## Scope
+Use this when a customer questions a charge: an amount they do not recognize,
+a charge larger than expected, a duplicate charge, or a charge after they
+believed a service had ended. Refund eligibility itself is governed by the
+refund policy; this procedure focuses on investigating the charge.
+
+## Triage
+1. Identify the exact charge: date, amount, and descriptor.
+2. Match it to an order, subscription renewal, tax/shipping component, or
+   pre-authorization hold.
+3. Distinguish a true duplicate from a pending authorization that will drop
+   off automatically within 3–5 business days.
+
+## Common Causes
+- **Pre-authorization holds:** temporary and release on their own; explain
+  rather than refund.
+- **Proration:** plan changes mid-cycle create a partial line item.
+- **Tax or shipping:** shown separately from the item subtotal.
+- **Genuine duplicate or system error:** reverse promptly and prioritize.
+
+## Resolution
+Confirmed billing errors and duplicates are corrected and refunded to the
+original payment method within 3–5 business days. If the customer initiated a
+chargeback with their bank, do not also issue a manual refund — coordinate
+through the payments team to avoid a double credit.
+
+## Agent Steps
+1. Verify identity per account recovery standards before discussing charges.
+2. Explain the charge clearly or open a correction.
+3. Provide a reference number and the expected resolution timeline.
+4. Log the dispute reason for financial reporting.
+
+## Escalation
+Disputed amounts above standard agent authority, chargeback conflicts, or
+suspected fraud route to the billing supervisor via the escalation matrix.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/billing_disputes.md'],True,True,0.22922636103151864,0.2874617737003058,0.1318051575931232,0.1651376146788991,0.0022524383986394217,0.0037927136118446688,False,False
+i do not know how i can see the cancellation charge,check_cancellation_fee,CANCEL,"If you're unable to see the cancellation charge, it could be because your bank or credit card company is automatically applying fees for cancellations without requiring you to opt-in. This is called ""hidden fees"" and is common in many online services.
+To avoid hidden fees when canceling an order, you should always check the terms of service before making a purchase. If there are any fees associated with cancellations, make sure they are clearly stated and that you have agreed to them before completing the transaction.
+In addition, some companies offer options to pay in full at checkout or to receive a refund if the","To view the cancellation charge, you should check your account statements or contact your support team. They will provide details about the transaction that occurred as part of the cancellation process. If you need assistance with logging into your account or understanding the statement, please let me know, and I'll guide you through those steps.","# Subscription Cancellation
+
+## Scope
+Covers customers who want to cancel a recurring subscription, pause it, or
+stop auto-renewal. Refunds for already-billed periods follow the refund
+policy.
+
+## Cancellation Options
+- **Cancel at period end (default):** access continues until the paid period
+  expires; no further charges occur.
+- **Immediate cancellation:** access ends now; eligible unused time may be
+  refunded only where the plan terms or local law require it.
+- **Pause:** billing suspends for a chosen interval and resumes automatically
+  unless cancelled.
+
+## Auto-Renewal
+Auto-renewal is on by default. Disabling it keeps the subscription active
+through the current period and prevents the next charge. Confirm to the
+customer the exact date the final access ends.
+
+## Retention
+Offering a pause or a downgrade is acceptable when the customer's concern is
+price or temporary non-use. Do not apply pressure, and always honor a clear
+cancellation request even if a retention offer was declined.
+
+## Agent Steps
+1. Verify identity and locate the active subscription.
+2. Confirm which option the customer wants and the effective date.
+3. Process the change and disable auto-renewal if requested.
+4. Send written confirmation including the last day of access and whether any
+   refund applies.
+5. Log the cancellation reason.
+
+## Communication
+Acknowledge the request promptly, avoid dark patterns, and never silently
+keep a subscription active after a cancellation request. Escalate billing
+conflicts arising from cancellation via the escalation matrix.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/subscription_cancellation.md'],True,True,0.22551928783382788,0.1258741258741259,0.11869436201780414,0.09090909090909091,0.0021131953717627803,0.0004232085050412954,False,False
+I am waiting for a reimbursement of {{Refund Amount}} dollars,track_refund,REFUND,Hello! I'm sorry to hear that you're waiting for a refund. Can you please provide me with the Refund Amount so I can assist you in processing it?,"To ensure you receive your refund promptly, please follow these steps:
+
+1. **Verify Order Details**: Double-check your order number and the date it was placed or delivered (whichever is later). This will help us confirm the validity of your claim.
+
+2. **Confirm Item Condition**: Ensure the item is still in its original condition. If it has been used, we cannot process a refund unless it is defective.
+
+3. **Check Previous Refunds**: Review any previous refunds associated with this order. We do not issue refunds for promotional discounts or restocking fees applied to opened products.
+
+4. **","# Refund Policy
+
+## Eligibility
+Customers may request a refund within 30 days of the original purchase or
+delivery date, whichever is later. To be eligible, the item must be unused or
+defective, and the request must reference a valid order identifier. Digital
+goods and subscription fees already consumed are non-refundable except where
+required by local consumer law.
+
+## Refund Methods
+Approved refunds are issued to the original payment method. If the original
+card or wallet is no longer active, store credit of equal value is offered as
+an alternative. Cash refunds are not provided for online orders.
+
+## Processing Time
+Once a refund is approved, the amount is released within 5–7 business days.
+Bank or card-network posting can add a further 3–5 business days, so advise
+customers that the full cycle may take up to 12 business days. Duplicate or
+accidental charges are prioritized and typically reversed within 3 business
+days.
+
+## Partial Refunds
+Partial refunds apply when only some items in an order are returned, when a
+promotional discount must be recalculated, or when a restocking deduction
+applies to opened non-defective goods. Defective items are always refunded in
+full, including original shipping.
+
+## Agent Steps
+1. Verify the order identifier and purchase date.
+2. Confirm the item condition and refund reason.
+3. Check for prior refunds on the same order to avoid double processing.
+4. Submit the refund and share the expected timeline above.
+5. Log the reason code for reporting.
+
+## Escalation
+If the customer disputes a denied refund, or the amount exceeds standard
+agent authority, route the case to a supervisor using the escalation matrix.
+Never promise an exact posting date controlled by the customer's bank.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/refund_policy.md'],True,True,0.08414239482200649,0.2773333333333334,0.05825242718446601,0.144,1.4356596755349113e-06,0.001668569557265222,False,False
+i do not know what i have to do to ask for a rebate of money,get_refund,REFUND,"To request a rebate, you will need to follow these steps:
+
+1. Determine the type of rebate: There are different types of rebates such as energy, vehicle, home improvement, and appliance rebates.
+
+2. Check eligibility requirements: Each rebate program has its own set of eligibility criteria that must be met before you can receive the rebate.
+
+3. Find your local rebate program: You can find information on available rebates by visiting websites like Energy Star or the website of the rebate program in your state or province.
+
+4. Fill out an application form: Most rebate programs require you to fill out","If you're unsure about how to request a rebate, here’s a step-by-step guide:
+
+1. **Identify the Rebate**: Determine if there's a specific program or company offering rebates related to your purchase. This could be for energy efficiency, discounts on certain products, or other promotions.
+
+2. **Check Eligibility**: Review any criteria required to qualify for the rebate. These might include the type of product purchased, the quantity, and sometimes even the time frame.
+
+3. **Locate Your Purchase Details**: Gather all relevant information such as the date of purchase, the location where","# Billing Disputes
+
+## Scope
+Use this when a customer questions a charge: an amount they do not recognize,
+a charge larger than expected, a duplicate charge, or a charge after they
+believed a service had ended. Refund eligibility itself is governed by the
+refund policy; this procedure focuses on investigating the charge.
+
+## Triage
+1. Identify the exact charge: date, amount, and descriptor.
+2. Match it to an order, subscription renewal, tax/shipping component, or
+   pre-authorization hold.
+3. Distinguish a true duplicate from a pending authorization that will drop
+   off automatically within 3–5 business days.
+
+## Common Causes
+- **Pre-authorization holds:** temporary and release on their own; explain
+  rather than refund.
+- **Proration:** plan changes mid-cycle create a partial line item.
+- **Tax or shipping:** shown separately from the item subtotal.
+- **Genuine duplicate or system error:** reverse promptly and prioritize.
+
+## Resolution
+Confirmed billing errors and duplicates are corrected and refunded to the
+original payment method within 3–5 business days. If the customer initiated a
+chargeback with their bank, do not also issue a manual refund — coordinate
+through the payments team to avoid a double credit.
+
+## Agent Steps
+1. Verify identity per account recovery standards before discussing charges.
+2. Explain the charge clearly or open a correction.
+3. Provide a reference number and the expected resolution timeline.
+4. Log the dispute reason for financial reporting.
+
+## Escalation
+Disputed amounts above standard agent authority, chargeback conflicts, or
+suspected fraud route to the billing supervisor via the escalation matrix.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/billing_disputes.md'],True,True,0.14492753623188406,0.16519174041297935,0.08115942028985508,0.10029498525073745,0.00088535643815137,0.0007355597915490119,False,False
+open another premium account for mum,create_account,ACCOUNT,"I'm sorry, but I am not able to assist with that. Is there anything else you need help with?","I'm sorry, but I don't have the capability to perform actions like opening an account for someone else. My purpose is to assist with information and support related to your current situation. If you need help with something specific, please let me know how I can assist you further.","# Technical Troubleshooting
+
+## Scope
+Covers product and platform technical issues: app crashes, login failures
+caused by the client, sync errors, broken features, errors on checkout, and
+performance problems. Account access policy questions follow account recovery.
+
+## First-Line Steps
+1. Capture the exact symptom, when it started, and whether it is reproducible.
+2. Record environment: app or browser version, operating system, and device.
+3. Try the standard recovery sequence: update to the latest version, restart
+   the app, clear cache, and retry on another network or device.
+4. Confirm whether the issue is account-specific or affects all users (check
+   the status dashboard for a known incident).
+
+## Crashes And Errors
+For repeatable crashes, collect the action that triggers it and any error
+code or screenshot. For checkout or payment errors, do not retry charges
+repeatedly — confirm whether any charge actually posted before advising a
+second attempt.
+
+## Data And Sync
+If data is missing or not syncing, avoid destructive steps (reinstall,
+account reset) until a backup or server-side copy is confirmed, to prevent
+permanent loss.
+
+## Escalation To Engineering
+Escalate when: the issue is reproducible after first-line steps, multiple
+customers report the same symptom, data loss is involved, or a security flaw
+is suspected. Provide the reproduction steps, environment, and timestamps so
+engineering can act without re-contacting the customer.
+
+## Communication
+Give one clear instruction at a time, set expectations for investigation
+time, and never blame the customer. Follow the escalation matrix for severity
+and routing.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/technical_troubleshooting.md'],True,True,0.030418250950570342,0.08843537414965986,0.022813688212927757,0.05442176870748299,7.842103464771362e-08,0.0001163982082902091,False,False
+can you help me report troubles with payment?,payment_issue,PAYMENT,"Of course! I'd be happy to assist you in reporting any issues related to your payments. Please provide as much detail as possible so that we can better understand the problem and find a solution. Here are some steps you can follow:
+
+1. **Check Your Account Status**: First, ensure that there is no issue with your account itself. You might need to contact your bank or financial institution for assistance if this is the case.
+
+2. **Review Payment History**: Check your transaction history on the platform where you made the payment. Look for any errors or discrepancies in the transaction details.
+
+3. **",I'm here to assist you! Please provide more details about your payment issues so I can better understand how we might resolve them.,"# Payment Methods
+
+## Accepted Methods
+The store accepts major credit and debit cards, common digital wallets, and
+bank transfer for eligible regions. Gift cards and store credit can be
+combined with one other payment method at checkout. Cash on delivery is not
+offered for online orders.
+
+## Authorization vs Capture
+At checkout the payment is authorized (a temporary hold) and only captured
+when the order ships. A visible pending hold that does not match the final
+total is normal and resolves within 3–5 business days; explain this before
+treating it as a billing dispute.
+
+## Failed Or Declined Payments
+Common causes: insufficient funds, an expired card, a billing-address
+mismatch, or the bank's fraud screening. Advise the customer to verify card
+details and contact their bank if the decline persists. Never ask the
+customer to send full card numbers or security codes through chat or email.
+
+## Updating Payment Details
+Customers update saved payment methods in account settings. For a failed
+subscription renewal, updating the method and retrying restores the
+subscription without creating a new one.
+
+## Currency And Fees
+Charges are billed in the store's listed currency. Foreign-exchange
+conversion or international fees are set by the customer's bank and are not
+controlled or refundable by support.
+
+## Agent Steps
+1. Verify identity before discussing any payment record.
+2. Identify whether the issue is an authorization hold, a decline, or a true
+   charge problem.
+3. For declines, guide a safe retry; for charge problems, follow billing
+   disputes.
+4. Escalate suspected fraud through the escalation matrix.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/payment_methods.md'],True,True,0.23529411764705888,0.043165467625899276,0.10084033613445377,0.02877697841726619,0.0017325138849168876,4.874785261772289e-07,False,False
+I don't know how I can talk to cstomer support,contact_customer_service,CONTACT,"If you're having trouble talking to customer support, here are some steps you can take:
+
+1. **Check Your Email**: Many companies have an email address for customers to reach out with questions or complaints.
+
+2. **Use Social Media**: Companies often have social media accounts where they post updates and answer questions from their followers.
+
+3. **Contact the Company's Customer Service Number**: If none of these options work, try calling the company’s customer service number directly.
+
+4. **Visit the Company's Website**: Some companies have online chat features that allow you to communicate with representatives in real-time.
+
+5","You can reach out to our customer support via live chat, email, or phone. For live chat, you should be able to start a conversation within 30 seconds. If you prefer email or phone, please provide your contact information so we can assist you promptly.","# Working Hours
+
+## Support Availability
+Live chat and phone support operate Monday to Friday, 08:00–20:00, and
+weekends 10:00–18:00, in the customer's local business region. Email and
+ticket support are accepted 24/7 and answered during staffed hours.
+
+## Response Targets
+- Live chat: under 2 minutes to first response during staffed hours.
+- Phone: under 5 minutes average wait during staffed hours.
+- Email or ticket: first reply within one business day; complex cases within
+  three business days with interim updates.
+
+## After-Hours Handling
+Outside staffed hours, customers can self-serve through the help center,
+order tracking, and the password reset flow. Critical issues — confirmed
+fraud, account takeover, or a major outage — are monitored continuously and
+actioned by the on-call queue regardless of the clock.
+
+## Holidays And Peak Periods
+On public holidays, support runs reduced weekend hours. During peak sale
+periods, response targets may extend; set expectations honestly rather than
+quoting standard times the team cannot meet.
+
+## Time Zones
+Always confirm the customer's time zone before promising a callback or
+follow-up window, and express commitments in the customer's local time to
+avoid missed connections.
+
+## Agent Guidance
+If a customer is contacting outside staffed hours with a non-critical issue,
+acknowledge receipt, set a realistic next-reply time, and point them to
+relevant self-service procedures. Do not promise immediate human follow-up
+that the current staffing cannot deliver.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/working_hours.md'],True,True,0.22686567164179108,0.13620071684587814,0.10149253731343284,0.07168458781362007,0.0010062390704249846,0.00012460152935363008,True,True
+error with sign-up,registration_problems,ACCOUNT,I'm sorry to hear that you're experiencing an error when signing up. Can you please provide more information about the specific error message or issue you're encountering? This will help me better understand your situation and assist you in resolving it.,"I'm sorry, I don't see any error message provided. Could you please provide more details so I can assist you better?","# Password Reset
+
+## Scope
+This covers the routine case of a customer who knows their account email but
+has forgotten or wants to change their password. Lockouts, lost email access,
+or suspected compromise follow the account recovery procedure instead.
+
+## Self-Service Flow
+Direct the customer to the ""Forgot password"" link on the sign-in page. A reset
+email is sent to the registered address and the link is valid for 60 minutes
+and single use. Advise checking spam folders and allowing a few minutes for
+delivery.
+
+## Common Failure Points
+- **No email received:** confirm the spelling of the registered address,
+  resend once, and check the address is not an unverified alias.
+- **Link expired or already used:** generate a fresh reset; old links
+  intentionally stop working for security.
+- **Reset succeeds but sign-in still fails:** confirm the customer is using
+  the updated password and not a saved browser autofill of the old one.
+
+## Password Requirements
+Minimum 10 characters with a mix of letter case and at least one number or
+symbol. Reused or breached passwords are rejected. Encourage a password
+manager and two-factor authentication.
+
+## Agent Steps
+1. Confirm the registered email.
+2. Trigger or guide the self-service reset; do not set a password on the
+   customer's behalf.
+3. If delivery fails repeatedly, verify the address health and escalate to
+   account recovery.
+4. Confirm the customer can sign in before closing.
+
+## Communication
+Keep it brief and reassuring. Never ask the customer to send their password,
+and never share a one-time link through an unverified channel.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/password_reset.md'],True,True,0.06688963210702342,0.007194244604316547,0.05351170568561873,0.007194244604316547,3.68356643933598e-05,1.1464568466641295e-07,False,False
+I need assistance to restore the password of my profile,recover_password,ACCOUNT,"Certainly! I'd be happy to help you with that. To reset your password, please follow these steps:
+
+1. **Log in**: First, log into your account on the website or app where you want to reset your password.
+
+2. **Find the Password Reset Option**: Look for an option labeled ""Forgot Your Password?"" or something similar. This will typically lead you through a process to reset your password.
+
+3. **Follow the Instructions**: Follow the instructions provided by the site. They usually involve entering your email address and then following a link sent to your email (or another method if you","To help you reset your password, please click on the ""Forgot password"" link located on the login page. This will send a reset email to the associated email address. The link is valid for 60 minutes and should be clicked within that time frame. Please ensure you have checked your spam folder as sometimes emails might get filtered there. Once you receive the email, open it and follow the instructions provided to reset your password. If you encounter any issues during the process, feel free to reach out for further assistance.","# Password Reset
+
+## Scope
+This covers the routine case of a customer who knows their account email but
+has forgotten or wants to change their password. Lockouts, lost email access,
+or suspected compromise follow the account recovery procedure instead.
+
+## Self-Service Flow
+Direct the customer to the ""Forgot password"" link on the sign-in page. A reset
+email is sent to the registered address and the link is valid for 60 minutes
+and single use. Advise checking spam folders and allowing a few minutes for
+delivery.
+
+## Common Failure Points
+- **No email received:** confirm the spelling of the registered address,
+  resend once, and check the address is not an unverified alias.
+- **Link expired or already used:** generate a fresh reset; old links
+  intentionally stop working for security.
+- **Reset succeeds but sign-in still fails:** confirm the customer is using
+  the updated password and not a saved browser autofill of the old one.
+
+## Password Requirements
+Minimum 10 characters with a mix of letter case and at least one number or
+symbol. Reused or breached passwords are rejected. Encourage a password
+manager and two-factor authentication.
+
+## Agent Steps
+1. Confirm the registered email.
+2. Trigger or guide the self-service reset; do not set a password on the
+   customer's behalf.
+3. If delivery fails repeatedly, verify the address health and escalate to
+   account recovery.
+4. Confirm the customer can sign in before closing.
+
+## Communication
+Keep it brief and reassuring. Never ask the customer to send their password,
+and never share a one-time link through an unverified channel.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/password_reset.md'],True,True,0.2598870056497175,0.27745664739884396,0.12994350282485875,0.20809248554913293,0.0022184019871872864,0.02055102742295105,False,False
+I do not know what I have to do to chat with a human agent,contact_human_agent,CONTACT,"If you're having trouble chatting with a human agent, it could be due to several reasons such as the system being down or experiencing technical issues. Here are some steps you can try:
+
+1. **Check Your Internet Connection**: Ensure that your internet connection is stable and fast enough for online communication.
+
+2. **Clear Browser Cache**: Clearing your browser cache might help resolve any temporary glitches on the website.
+
+3. **Try Again Later**: Sometimes, websites experience downtime during peak hours. Try checking back later in the day when traffic is lower.
+
+4. **Contact Support**: If none of these solutions","To chat with a human agent, you should initiate your conversation via live chat. Simply click on the ""Chat"" option at the top of the page where you're currently viewing information or services. This will open up a chat window where you can start typing your message. Once you've entered your message, select ""Send Chat Message."" If you need assistance, please let me know how you would like to proceed.","# Working Hours
+
+## Support Availability
+Live chat and phone support operate Monday to Friday, 08:00–20:00, and
+weekends 10:00–18:00, in the customer's local business region. Email and
+ticket support are accepted 24/7 and answered during staffed hours.
+
+## Response Targets
+- Live chat: under 2 minutes to first response during staffed hours.
+- Phone: under 5 minutes average wait during staffed hours.
+- Email or ticket: first reply within one business day; complex cases within
+  three business days with interim updates.
+
+## After-Hours Handling
+Outside staffed hours, customers can self-serve through the help center,
+order tracking, and the password reset flow. Critical issues — confirmed
+fraud, account takeover, or a major outage — are monitored continuously and
+actioned by the on-call queue regardless of the clock.
+
+## Holidays And Peak Periods
+On public holidays, support runs reduced weekend hours. During peak sale
+periods, response targets may extend; set expectations honestly rather than
+quoting standard times the team cannot meet.
+
+## Time Zones
+Always confirm the customer's time zone before promising a callback or
+follow-up window, and express commitments in the customer's local time to
+avoid missed connections.
+
+## Agent Guidance
+If a customer is contacting outside staffed hours with a non-critical issue,
+acknowledge receipt, set a realistic next-reply time, and point them to
+relevant self-service procedures. Do not promise immediate human follow-up
+that the current staffing cannot deliver.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/working_hours.md'],True,True,0.17417417417417416,0.14379084967320263,0.09009009009009009,0.08496732026143791,0.002187317918893806,0.0010910532259441673,True,False
+how can I check the available payment modalities?,check_payment_methods,PAYMENT,"To check the available payment modalities, you can follow these steps:
+
+1. **Visit Your Account Page**: Log in to your account and navigate to the page where you manage or view your payments.
+
+2. **Review Payment Options**: Look for sections labeled ""Payment Methods,"" ""Payment Options,"" or something similar. This section will list all the different ways you can pay for products or services on your platform.
+
+3. **Check Subscription Details**: If applicable, look at your subscription details. Many platforms offer various payment options through subscriptions, such as monthly, yearly, or one-time payments.
+
+4.","To check the available payment modalities, you should visit your account settings page. Here, you will find a list of all accepted payment methods including major credit and debit cards, digital wallets, bank transfers, gift cards, and store credits. If you need help understanding how to use these options, our support team is here to assist you.","# Payment Methods
+
+## Accepted Methods
+The store accepts major credit and debit cards, common digital wallets, and
+bank transfer for eligible regions. Gift cards and store credit can be
+combined with one other payment method at checkout. Cash on delivery is not
+offered for online orders.
+
+## Authorization vs Capture
+At checkout the payment is authorized (a temporary hold) and only captured
+when the order ships. A visible pending hold that does not match the final
+total is normal and resolves within 3–5 business days; explain this before
+treating it as a billing dispute.
+
+## Failed Or Declined Payments
+Common causes: insufficient funds, an expired card, a billing-address
+mismatch, or the bank's fraud screening. Advise the customer to verify card
+details and contact their bank if the decline persists. Never ask the
+customer to send full card numbers or security codes through chat or email.
+
+## Updating Payment Details
+Customers update saved payment methods in account settings. For a failed
+subscription renewal, updating the method and retrying restores the
+subscription without creating a new one.
+
+## Currency And Fees
+Charges are billed in the store's listed currency. Foreign-exchange
+conversion or international fees are set by the customer's bank and are not
+controlled or refundable by support.
+
+## Agent Steps
+1. Verify identity before discussing any payment record.
+2. Identify whether the issue is an authorization hold, a decline, or a true
+   charge problem.
+3. For declines, guide a safe retry; for charge problems, follow billing
+   disputes.
+4. Escalate suspected fraud through the escalation matrix.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/payment_methods.md'],True,True,0.24137931034482757,0.180064308681672,0.09195402298850575,0.13504823151125403,0.0007832273959637367,0.0029695729964123764,False,False
+are the charges of ur services reimbursable,check_refund_policy,REFUND,"I'm sorry, but as an AI language model, I do not provide any specific information about reimbursement policies for my services. However, it is important to check with your insurance provider or healthcare plan to determine if their coverage includes reimbursement for the services provided by me. They will be able to give you more accurate and up-to-date information on this topic.","Yes, if you have any disputes regarding charges related to your services, we can help investigate and resolve them according to our policies. Please provide more details about the specific charges so we can better assist you.","# Billing Disputes
+
+## Scope
+Use this when a customer questions a charge: an amount they do not recognize,
+a charge larger than expected, a duplicate charge, or a charge after they
+believed a service had ended. Refund eligibility itself is governed by the
+refund policy; this procedure focuses on investigating the charge.
+
+## Triage
+1. Identify the exact charge: date, amount, and descriptor.
+2. Match it to an order, subscription renewal, tax/shipping component, or
+   pre-authorization hold.
+3. Distinguish a true duplicate from a pending authorization that will drop
+   off automatically within 3–5 business days.
+
+## Common Causes
+- **Pre-authorization holds:** temporary and release on their own; explain
+  rather than refund.
+- **Proration:** plan changes mid-cycle create a partial line item.
+- **Tax or shipping:** shown separately from the item subtotal.
+- **Genuine duplicate or system error:** reverse promptly and prioritize.
+
+## Resolution
+Confirmed billing errors and duplicates are corrected and refunded to the
+original payment method within 3–5 business days. If the customer initiated a
+chargeback with their bank, do not also issue a manual refund — coordinate
+through the payments team to avoid a double credit.
+
+## Agent Steps
+1. Verify identity per account recovery standards before discussing charges.
+2. Explain the charge clearly or open a correction.
+3. Provide a reference number and the expected resolution timeline.
+4. Log the dispute reason for financial reporting.
+
+## Escalation
+Disputed amounts above standard agent authority, chargeback conflicts, or
+suspected fraud route to the billing supervisor via the escalation matrix.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/billing_disputes.md'],True,True,0.16828478964401292,0.08540925266903913,0.0970873786407767,0.056939501779359435,0.0005261556744106872,2.2406525030353546e-05,False,False
+i try to chat with a live agent,contact_human_agent,CONTACT,"I'm sorry, but I am unable to assist with that. Is there anything else you would like help with?","I'm sorry, but I don't see any option for you to chat with a live agent at the moment. Could you please provide more details?","# Working Hours
+
+## Support Availability
+Live chat and phone support operate Monday to Friday, 08:00–20:00, and
+weekends 10:00–18:00, in the customer's local business region. Email and
+ticket support are accepted 24/7 and answered during staffed hours.
+
+## Response Targets
+- Live chat: under 2 minutes to first response during staffed hours.
+- Phone: under 5 minutes average wait during staffed hours.
+- Email or ticket: first reply within one business day; complex cases within
+  three business days with interim updates.
+
+## After-Hours Handling
+Outside staffed hours, customers can self-serve through the help center,
+order tracking, and the password reset flow. Critical issues — confirmed
+fraud, account takeover, or a major outage — are monitored continuously and
+actioned by the on-call queue regardless of the clock.
+
+## Holidays And Peak Periods
+On public holidays, support runs reduced weekend hours. During peak sale
+periods, response targets may extend; set expectations honestly rather than
+quoting standard times the team cannot meet.
+
+## Time Zones
+Always confirm the customer's time zone before promising a callback or
+follow-up window, and express commitments in the customer's local time to
+avoid missed connections.
+
+## Agent Guidance
+If a customer is contacting outside staffed hours with a non-critical issue,
+acknowledge receipt, set a realistic next-reply time, and point them to
+relevant self-service procedures. Do not promise immediate human follow-up
+that the current staffing cannot deliver.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/working_hours.md'],True,True,0.047244094488188976,0.05363984674329502,0.03149606299212599,0.04597701149425287,2.2381658254948088e-07,5.993711932617463e-06,False,False
+how can I purchase several of your article?,place_order,ORDER,"I'm sorry, but as an AI language model, I don't have the ability to sell or distribute any products. However, you can easily purchase my articles by visiting my website and clicking on the ""Shop"" button located at the top right corner of the page. From there, you'll be able to browse through different categories of articles and choose which ones you'd like to purchase. Please note that purchasing multiple articles may incur additional shipping costs, so please check with your local postal service for specific information.","To purchase multiple articles from our store, please visit our website and select ""Add to Cart"" for each item you wish to buy. Once added to your cart, proceed to checkout. Please note that we do not currently offer bulk purchasing options through our online platform; however, if you have specific quantities in mind, consider contacting us directly via email or phone for assistance.","# Product Return
+
+## Scope
+Covers physically returning an item, whether for a refund, an exchange, or a
+warranty replacement. The monetary outcome is governed by the refund policy;
+this procedure covers the logistics of getting the item back.
+
+## Return Window
+Items may be returned within 30 days of delivery. They should be in resalable
+condition with original packaging where practical. Defective or
+incorrectly-shipped items can be returned at any reasonable time and never
+incur a restocking deduction.
+
+## Return Methods
+1. Issue a prepaid return label for defective or wrong-item cases at no cost
+   to the customer.
+2. For change-of-mind returns, the customer may be responsible for return
+   shipping unless a free-returns promotion applies.
+3. Provide a return reference and instructions for drop-off or pickup.
+
+## Exchanges
+For size, color, or model swaps, create the replacement order on a hold and
+release it once the carrier scans the returned item, or immediately for
+trusted accounts. Explain any price difference.
+
+## Inspection
+On receipt, the warehouse inspects the item and confirms condition before the
+refund or exchange is finalized, typically within 2 business days of delivery
+back to the facility.
+
+## Agent Steps
+1. Verify the order and reason for return.
+2. Select the correct return method and fee treatment.
+3. Send the label and clear packing instructions.
+4. Set expectations: inspection time plus refund timeline from the refund
+   policy.
+
+## Escalation
+Disputed condition assessments or high-value items follow the escalation
+matrix.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/product_return.md'],True,True,0.16816816816816818,0.0784313725490196,0.08408408408408409,0.045751633986928095,0.0007581725334003069,0.000300664903687543,False,False
+I want help speaking to customer service,contact_customer_service,CONTACT,"Sure, I'd be happy to help you speak with customer service! Here's how you can do it:
+
+1. **Choose the Right Channel**: Decide whether you prefer to call, email, or chat with someone online. Different companies have different preferences for communication channels.
+
+2. **Gather Information**: Before reaching out, gather any relevant information such as your account number, order details, and specific questions about products or services.
+
+3. **Prepare Your Questions**: Write down what you would like to ask or discuss. This will help keep you focused during the conversation.
+
+4. **Be Clear and","To speak to our customer service, please press **1** on your keypad. If you need assistance right away, we recommend calling us at **1-800-555-1234** for live chat support. For email or ticket support, please use **support@example.com**. Our representatives will be available Monday through Friday from **9 AM to 6 PM** Eastern Standard Time. Please note that some services might have different operating hours based on your location. Thank you for choosing our company!","# Working Hours
+
+## Support Availability
+Live chat and phone support operate Monday to Friday, 08:00–20:00, and
+weekends 10:00–18:00, in the customer's local business region. Email and
+ticket support are accepted 24/7 and answered during staffed hours.
+
+## Response Targets
+- Live chat: under 2 minutes to first response during staffed hours.
+- Phone: under 5 minutes average wait during staffed hours.
+- Email or ticket: first reply within one business day; complex cases within
+  three business days with interim updates.
+
+## After-Hours Handling
+Outside staffed hours, customers can self-serve through the help center,
+order tracking, and the password reset flow. Critical issues — confirmed
+fraud, account takeover, or a major outage — are monitored continuously and
+actioned by the on-call queue regardless of the clock.
+
+## Holidays And Peak Periods
+On public holidays, support runs reduced weekend hours. During peak sale
+periods, response targets may extend; set expectations honestly rather than
+quoting standard times the team cannot meet.
+
+## Time Zones
+Always confirm the customer's time zone before promising a callback or
+follow-up window, and express commitments in the customer's local time to
+avoid missed connections.
+
+## Agent Guidance
+If a customer is contacting outside staffed hours with a non-critical issue,
+acknowledge receipt, set a realistic next-reply time, and point them to
+relevant self-service procedures. Do not promise immediate human follow-up
+that the current staffing cannot deliver.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/working_hours.md'],True,True,0.1641337386018237,0.16666666666666666,0.0790273556231003,0.07051282051282051,0.0009625900224621269,0.000541954860830918,True,True
+i need help to get my invoices from {{Person Name}},get_invoice,INVOICE,"I'm sorry, but I don't have access to personal information or contact details of individuals. Can you please provide me with the name of the person who needs their invoices? Once I have that information, I can assist you in getting them for them.","To assist you in obtaining your invoices from {{Person Name}}, please follow these steps:
+
+1. **Confirm the Invoice Request**: Ensure that you are requesting the correct invoice(s) from {{Person Name}}. Verify if there are multiple invoices involved (e.g., purchase orders, service charges).
+
+2. **Contact {{Person Name}} Directly**:
+    - Reach out via email or phone to confirm the availability of the requested invoices.
+    - Provide them with your name, the date range of the invoices needed, and any specific details such as product categories or dates.
+
+3. **Provide Necessary Information","# Order Tracking
+
+## Scope
+Helps customers locate an order and interpret its status. Orders that have
+clearly exceeded their delivery window follow the shipping delays procedure.
+
+## Order States
+- **Processing:** payment confirmed, not yet packed.
+- **Preparing to ship:** packed, awaiting carrier pickup.
+- **In transit:** carrier has the parcel; tracking events update as it moves.
+- **Out for delivery:** on the vehicle for delivery that day.
+- **Delivered:** carrier marked the parcel delivered.
+- **Exception:** address issue, failed delivery, or held parcel needing
+  action.
+
+## Finding The Order
+Locate the order by its identifier and the registered email. Provide the
+tracking number and carrier link. Tracking can take up to 24 hours to show
+the first scan after a label is created, so a label with no movement on day
+one is expected, not lost.
+
+## ""Delivered But Not Received""
+1. Confirm the shipping address on the order.
+2. Ask the customer to check with neighbors, household members, and safe
+   drop-off spots, and to allow 24 hours, as carriers sometimes scan early.
+3. If still missing, open a carrier investigation and offer a replacement or
+   refund per the shipping delays and refund procedures.
+
+## Exceptions
+For address errors caught before delivery, attempt an address correction with
+the carrier. For held parcels, relay the action the customer must take.
+
+## Communication
+Always leave the customer with the tracking reference, the current state in
+plain language, and a clear next step or follow-up time.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/order_tracking.md'],True,True,0.1,0.17956656346749228,0.05714285714285715,0.09907120743034056,0.00014066091738122098,0.00075395765737685,False,False
+can you help me seeing when my product is going to arrive?,delivery_period,DELIVERY,"I'm sorry, but as an AI language model, I don't have access to real-time information about your order or the shipping company's status. However, most online retailers provide tracking information for their orders through their website or app. You can usually find this information by logging into your account and checking the ""My Orders"" section. If you're not sure how to do that, please let me know and I'll be happy to assist you further.","I'm sorry, but I don't have access to real-time information about your specific order's status. You should check the tracking link provided in your email or the website where you placed the order. This will show you the current location of your package and any updates from the carrier. Please note that delays can sometimes occur due to various factors such as traffic, weather conditions, or unexpected issues with the carrier. If you're concerned about the timing, consider reaching out directly to the company through their support channels if they provide them. They might be able to offer additional assistance or compensation based on the circumstances","# Shipping Delays
+
+## Scope
+This procedure covers orders that have shipped but are running behind the
+estimated delivery date, as well as orders stuck in a pre-shipment state.
+
+## Standard Timelines
+Domestic orders deliver within 3–7 business days; international orders within
+10–21 business days. An order is only considered ""delayed"" once it has passed
+the upper bound of its quoted window. Carrier scans can lag reality by up to
+24 hours, so a single stale tracking event is not by itself a delay.
+
+## Agent Steps
+1. Confirm the order identifier and the original estimated window.
+2. Check the latest carrier scan and the warehouse dispatch status.
+3. If the parcel is in transit but late, open a carrier trace and tell the
+   customer to expect an update within 24–48 hours.
+4. If the parcel shows no movement for more than 5 business days, treat it as
+   potentially lost and offer a replacement shipment or a full refund.
+5. For weather, customs, or peak-season backlogs, explain the cause and give a
+   realistic revised estimate rather than a guaranteed date.
+
+## Compensation
+For significant delays the customer may be offered expedited reshipment at no
+cost, a shipping-fee refund, or a goodwill credit. Goodwill credit beyond the
+standard threshold requires supervisor approval per the escalation matrix.
+
+## Communication
+Acknowledge the inconvenience, give one clear next step, and avoid promising
+delivery dates that depend on third-party carriers. Always leave the customer
+with a tracking reference and a follow-up timeframe.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/shipping_delays.md'],True,True,0.16363636363636364,0.23333333333333334,0.08484848484848484,0.11666666666666667,0.0005289158399601344,0.0010618309700094362,False,False
+updating purchase {{Order Number}},change_order,ORDER,"I'm sorry, but I am not sure what you mean by ""updating purchase"". Could you please provide more information or context? I'll do my best to help you with your question.","Updating the payment details for Order Number {{Order Number}}. Please ensure all information provided is correct and try again. If you continue to experience issues, please reach out to our support team. Thank you for your patience.","# Payment Methods
+
+## Accepted Methods
+The store accepts major credit and debit cards, common digital wallets, and
+bank transfer for eligible regions. Gift cards and store credit can be
+combined with one other payment method at checkout. Cash on delivery is not
+offered for online orders.
+
+## Authorization vs Capture
+At checkout the payment is authorized (a temporary hold) and only captured
+when the order ships. A visible pending hold that does not match the final
+total is normal and resolves within 3–5 business days; explain this before
+treating it as a billing dispute.
+
+## Failed Or Declined Payments
+Common causes: insufficient funds, an expired card, a billing-address
+mismatch, or the bank's fraud screening. Advise the customer to verify card
+details and contact their bank if the decline persists. Never ask the
+customer to send full card numbers or security codes through chat or email.
+
+## Updating Payment Details
+Customers update saved payment methods in account settings. For a failed
+subscription renewal, updating the method and retrying restores the
+subscription without creating a new one.
+
+## Currency And Fees
+Charges are billed in the store's listed currency. Foreign-exchange
+conversion or international fees are set by the customer's bank and are not
+controlled or refundable by support.
+
+## Agent Steps
+1. Verify identity before discussing any payment record.
+2. Identify whether the issue is an authorization hold, a decline, or a true
+   charge problem.
+3. For declines, guide a safe retry; for charge problems, follow billing
+   disputes.
+4. Escalate suspected fraud through the escalation matrix.
+",['/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/payment_methods.md'],True,True,0.04181184668989547,0.10996563573883161,0.020905923344947733,0.07560137457044674,6.563037525014893e-06,4.376944772761263e-05,False,False

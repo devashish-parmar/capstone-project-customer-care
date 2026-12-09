@@ -1,0 +1,9 @@
+{
+  "test_query": "My order hasn't arrived yet and it's been over a week, what's going on?",
+  "ground_truth": "Domestic orders deliver within 3-7 business days.",
+  "baseline_output": "I'm sorry to hear that your order has not arrived as expected. Here are some steps you can take:\n\n1. Check the status of your order: You should be able to check the status of your order through the website or app where you made the purchase. If you're unable to see the status, contact the seller for assistance.\n\n2. Contact the seller: Reach out to the seller directly via email or phone to inquire about the delay in delivery. Provide them with your order number so they can track your order.\n\n3. Follow up regularly: Keep checking the status of your order and follow",
+  "naive_rag_output": "It seems like your order might be experiencing some delays. Given that you've already waited over a week without receiving it, we would recommend reaching out directly through our support system to inquire about the current status. This will help us understand if there are any issues with the shipping process or if there are additional steps needed to resolve the issue. Please let me know how I can assist further.",
+  "naive_rag_retrieved_sources": [
+    "/content/drive/MyDrive/Colab Notebooks/Capstone_Project-Cust_Care/corporate_policies/shipping_delays.md"
+  ]
+}

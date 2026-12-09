@@ -1,0 +1,20 @@
+{
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "lora_config": {
+    "r": 16,
+    "lora_alpha": 32,
+    "target_modules": [
+      "v_proj",
+      "q_proj"
+    ],
+    "lora_dropout": 0.05
+  },
+  "learning_rate": 0.0002,
+  "batch_size": 4,
+  "max_steps": 200,
+  "val_every": 10,
+  "patience": 3,
+  "seed": 42,
+  "best_val_loss": 0.4690620655916175,
+  "final_step": 200
+}
